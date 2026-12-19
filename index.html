@@ -1,0 +1,2937 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Say goodbye to boring forms and surveys. Meet Tally — the free, intuitive form builder you’ve been looking for." />
+  <meta name="theme-color" content="#ffffff" />
+  <meta property="og:title" content="Tally — Create Beautiful Forms for Free" />
+  <meta property="og:description" content="Say goodbye to boring forms and surveys. Meet Tally — the free, intuitive form builder you’ve been looking for." />
+  <meta property="og:type" content="website" />
+  <title>Tally — Create Beautiful Forms for Free</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M9 1.4v15.2M2.4 5.2l13.2 7.6M15.6 5.2L2.4 12.8' stroke='%23000000' stroke-width='2.7' stroke-linecap='butt'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=PT+Serif:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/index.css">
+</head>
+<body>
+
+  <!-- =========================
+       HEADER / NAVBAR
+  ========================== -->
+  <header class="navbar">
+    <a href="#" class="brand-logo" aria-label="Tally home">
+      <span>tally</span>
+      <svg class="brand-asterisk" viewBox="0 0 18 18" aria-hidden="true">
+        <path d="M9 1.4v15.2M2.4 5.2l13.2 7.6M15.6 5.2L2.4 12.8"
+              stroke="#000000" stroke-width="2.7" stroke-linecap="butt" />
+      </svg>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#pricing" class="nav-link nav-desktop-only">Pricing</a>
+      <a href="login.html" class="nav-link">Log in</a>
+      <a href="signup.html" class="nav-link">Sign up</a>
+      <a href="#create" class="nav-cta">Create form</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================
+         SECTION 1: HERO & DOODLES
+    ========================== -->
+    <section class="hero">
+      <div class="doodles-row" aria-hidden="true">
+
+        <!-- Left Doodle: "Yes!" -->
+        <svg class="doodle doodle-left" viewBox="0 0 185 160" fill="none">
+          <g transform="rotate(-30 66 70)">
+            <path d="M16 70 C15 47, 41 37, 68 38 C98 39, 120 49, 118 69 C116 86, 99 95, 78 96 L80 108 L64 95 C40 94, 17 87, 16 70 Z"
+                  stroke="#222222" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M22 62 C28 45, 58 41, 86 43 C106 45, 117 55, 116 67"
+                  stroke="#222222" stroke-width="1.2" stroke-linecap="round" opacity="0.65"/>
+            <g stroke="#222222" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M40 58 L46 70 M54 56 L45 71 L43 81"/>
+              <path d="M58 68 C63 68, 69 65, 68 61 C67 57, 61 57, 58 62 C55 67, 58 75, 65 74 C69 73, 72 71, 73 69"/>
+              <path d="M84 61 C81 58, 76 59, 76 63 C76 66, 84 66, 84 70 C84 74, 77 75, 74 72"/>
+              <path d="M94 55 L92 68"/>
+            </g>
+            <circle cx="91.4" cy="74.6" r="1.9" fill="#222222"/>
+          </g>
+          <g transform="translate(118 106) rotate(-42)">
+            <path d="M-19 -28 C-26 -10, -25 14, -14 29 C-4 41, 14 40, 21 26 C26 16, 26 -8, 17 -26 C10 -38, -11 -39, -19 -28 Z"
+                  stroke="#222222" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M-21 -12 C-27 4, -22 26, -8 36 C1 42, 13 40, 19 31"
+                  stroke="#222222" stroke-width="1.35" stroke-linecap="round" opacity="0.72"/>
+            <path d="M12 -33 C18 -40, 24 -43, 28 -45" stroke="#222222" stroke-width="2.1" stroke-linecap="round"/>
+            <path d="M18 -27 C24 -32, 30 -35, 34 -35" stroke="#222222" stroke-width="1.9" stroke-linecap="round"/>
+            <path d="M19 -20 C24 -22, 28 -23, 31 -22" stroke="#222222" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M21 8 C28 9, 28 19, 21 21" stroke="#222222" stroke-width="1.9" stroke-linecap="round"/>
+            <path d="M-12 -14 C-9 -18, -4 -18, -2 -14" stroke="#222222" stroke-width="1.7" stroke-linecap="round"/>
+            <path d="M-8 -8 L-5 -11" stroke="#222222" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M-2 -6 C5 -9, 9 -8, 10 -4" stroke="#222222" stroke-width="1.7" stroke-linecap="round"/>
+            <circle cx="5.5" cy="1" r="1.7" fill="#222222"/>
+            <path d="M-7 0 C-13 5, -13 10, -5 12" stroke="#222222" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M-3 18 C3 22, 10 20, 12 13" stroke="#222222" stroke-width="2.0" stroke-linecap="round"/>
+            <path d="M-1 19 C2 24, 8 24, 11 19" stroke="#222222" stroke-width="1.2" stroke-linecap="round"/>
+          </g>
+        </svg>
+
+        <!-- Center Doodle: 4 Gold Stars + 1 Outline Star -->
+        <svg class="doodle doodle-center" viewBox="0 0 165 186" fill="none">
+          <g transform="translate(82 52) rotate(-13)">
+            <path d="M-66 -4 C-67 -24, -39 -34, -2 -34 C38 -34, 66 -22, 65 -2 C64 16, 40 27, 4 27 L-10 38 L-13 26 C-45 25, -65 16, -66 -4 Z"
+                  stroke="#222222" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M-60 -13 C-44 -29, 24 -35, 58 -15"
+                  stroke="#222222" stroke-width="1.15" stroke-linecap="round" opacity="0.6"/>
+            <path d="M-56 14 C-46 21, -29 24, -14 24"
+                  stroke="#222222" stroke-width="1.15" stroke-linecap="round" opacity="0.55"/>
+            <path d="M-47 -9 L-44.2 -1.8 L-36.5 -1.4 L-42.6 3.5 L-40.7 11 L-47 6.8 L-53.4 11 L-51.5 3.5 L-57.6 -1.4 L-49.8 -1.8 Z"
+                  fill="#F6C424" stroke="#EAB308" stroke-width="1.1" stroke-linejoin="round" transform="translate(0 7) scale(0.92)"/>
+            <path d="M-23 -12 L-20 -4.2 L-11.6 -3.8 L-18.3 1.5 L-16.1 9.8 L-23 5.2 L-29.9 9.8 L-27.7 1.5 L-34.4 -3.8 L-26 -4.2 Z"
+                  fill="#F6C424" stroke="#EAB308" stroke-width="1.1" stroke-linejoin="round" transform="translate(0 3) rotate(5 -23 -1)"/>
+            <path d="M2 -12 L4.9 -4.5 L13 -4.1 L6.6 1 L8.6 8.9 L2 4.5 L-4.6 8.9 L-2.6 1 L-9 -4.1 L-0.9 -4.5 Z"
+                  fill="#F6C424" stroke="#EAB308" stroke-width="1.1" stroke-linejoin="round" transform="translate(1 0) rotate(-4 2 -1)"/>
+            <path d="M26 -11 L28.5 -4.2 L35.8 -3.8 L30 0.9 L31.8 8 L26 4 L20.2 8 L22 0.9 L16.2 -3.8 L23.5 -4.2 Z"
+                  fill="#F6C424" stroke="#EAB308" stroke-width="1.1" stroke-linejoin="round" transform="translate(1 -3) rotate(7 26 -2)"/>
+            <path d="M47 -10 L49.4 -4 L55.9 -3.6 L50.8 0.5 L52.4 6.8 L47 3.3 L41.6 6.8 L43.2 0.5 L38.1 -3.6 L44.6 -4 Z"
+                  fill="none" stroke="#222222" stroke-width="1.6" stroke-linejoin="round" transform="translate(1 -6) rotate(-5 47 -2)"/>
+          </g>
+          <g transform="translate(80 132) rotate(-8)">
+            <path d="M-19 -28 C-34 -18, -36 12, -22 30 C-12 42, 4 44, 15 36"
+                  stroke="#222222" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+            <path d="M-24 -18 C-31 -4, -30 14, -18 27"
+                  stroke="#222222" stroke-width="1.35" stroke-linecap="round" opacity="0.7"/>
+            <path d="M10 -34 C24 -22, 29 0, 22 22 C18 33, 8 40, -2 40"
+                  stroke="#222222" stroke-width="2.1" stroke-linecap="round" fill="none"/>
+            <path d="M22 -12 C34 -8, 36 8, 25 18"
+                  stroke="#222222" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+            <path d="M-12 -14 C-16 -2, -12 8, -2 8 C4 8, 8 2, 7 -6"
+                  stroke="#222222" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M-8 -8 L-5 -2" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+            <path d="M-2 -11 L1 -4" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="-1" cy="14" r="1.6" fill="#222222"/>
+            <path d="M-14 10 C-18 18, -11 26, -2 25"
+                  stroke="#222222" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M4 -20 C12 -20, 17 -12, 16 -2"
+                  stroke="#222222" stroke-width="1.6" stroke-linecap="round"/>
+          </g>
+        </svg>
+
+        <!-- Right Doodle: "...5 (6) 7..." -->
+        <svg class="doodle doodle-right" viewBox="0 0 185 168" fill="none">
+          <g transform="translate(86 58) rotate(-25)">
+            <path d="M-74 2 C-74 -18, -42 -28, 0 -27 C42 -26, 74 -14, 73 6 C72 24, 41 33, 2 32 L-8 44 L-12 31 C-48 29, -74 19, -74 2 Z"
+                  stroke="#222222" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M-67 -7 C-51 -22, 18 -27, 63 -9"
+                  stroke="#222222" stroke-width="1.15" stroke-linecap="round" opacity="0.58"/>
+            <circle cx="-58" cy="11" r="1.5" fill="#222222"/>
+            <circle cx="-52" cy="11" r="1.5" fill="#222222"/>
+            <circle cx="-46" cy="11" r="1.5" fill="#222222"/>
+            <path d="M-24 -6 L-36 -6 L-37 4 C-31 1, -23 3, -24 10 C-25 16, -34 17, -39 14"
+                  stroke="#222222" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M-2 -18 C-16 -17, -20 -1, -16 11 C-11 23, 6 24, 15 14 C22 5, 19 -12, 6 -17 C-2 -20, -10 -16, -12 -10"
+                  stroke="#EB36B8" stroke-width="2.35" stroke-linecap="round" fill="none"/>
+            <path d="M5 -10 C-2 -10, -8 -2, -7 7 C-6 14, 2 16, 7 11 C11 6, 8 -1, 1 -1 C-4 -1, -6 2, -7 5"
+                  stroke="#EB36B8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M27 -6 L42 -6 C38 2, 33 10, 31 16"
+                  stroke="#222222" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="48" cy="11" r="1.5" fill="#222222"/>
+            <circle cx="54" cy="11" r="1.5" fill="#222222"/>
+            <circle cx="60" cy="11" r="1.5" fill="#222222"/>
+          </g>
+          <g transform="translate(116 122) rotate(-22)">
+            <path d="M-12 -22 L-16 -36" stroke="#222222" stroke-width="2.1" stroke-linecap="round"/>
+            <path d="M-5 -24 L-5 -39" stroke="#222222" stroke-width="2.1" stroke-linecap="round"/>
+            <path d="M3 -24 L7 -37" stroke="#222222" stroke-width="2.1" stroke-linecap="round"/>
+            <path d="M10 -22 L17 -32" stroke="#222222" stroke-width="1.9" stroke-linecap="round"/>
+            <path d="M-18 -18 L-24 -27" stroke="#222222" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M-21 -16 C-26 0, -24 20, -11 28 C1 36, 17 31, 22 18 C27 4, 24 -16, 12 -23"
+                  stroke="#222222" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M-20 4 C-19 19, -9 31, 6 32"
+                  stroke="#222222" stroke-width="1.25" stroke-linecap="round" opacity="0.65"/>
+            <path d="M22 4 C30 2, 33 12, 27 18 C24 21, 20 20, 19 18"
+                  stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+            <path d="M24 9 C27 10, 26 14, 23 15"
+                  stroke="#222222" stroke-width="1.3" stroke-linecap="round"/>
+            <path d="M-12 -8 L-9 -12" stroke="#222222" stroke-width="2.3" stroke-linecap="round"/>
+            <path d="M2 -6 L4 -10" stroke="#222222" stroke-width="2.3" stroke-linecap="round"/>
+            <path d="M-7 -4 C-14 2, -13 8, -5 9" stroke="#222222" stroke-width="1.9" stroke-linecap="round"/>
+            <path d="M-4 17 C1 21, 9 19, 13 14" stroke="#222222" stroke-width="1.8" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </div>
+
+      <h1 class="hero-title">The simplest way to<br class="only-mobile"> create forms</h1>
+
+      <p class="hero-subtitle">
+        <span class="mob-line">Say goodbye to boring forms and</span>
+        <span class="mob-line">surveys. Meet Tally — the free, intuitive</span><br class="only-desktop">
+        <span class="mob-line">form builder you’ve been looking for.</span>
+      </p>
+
+      <a href="#create" class="hero-cta">
+        <span>Create a free form</span>
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 8h10M9 4l4 4-4 4"/>
+        </svg>
+      </a>
+
+      <p class="hero-no-signup">No signup required</p>
+    </section>
+
+    <!-- =========================
+         SECTION 1: 3-DOT DEMO CARD (Animated Walkthrough)
+    ========================== -->
+    <section class="video-section" aria-label="Product demo animation">
+      <div class="video-card tally-demo-card">
+        <div class="window-bar">
+          <div class="window-dots" aria-hidden="true">
+            <span class="window-dot"></span>
+            <span class="window-dot"></span>
+            <span class="window-dot"></span>
+          </div>
+          <span class="demo-status-pill" id="demoStatusPill">Live demo</span>
+        </div>
+
+        <div class="video-stage demo-stage" id="demoStage">
+          <!-- Editor Top Bar (hidden in final Preview mode) -->
+          <div class="demo-topbar" id="demoTopbar">
+            <div class="demo-breadcrumb">
+              <span class="demo-crumb-icon">✳</span>
+              <span>Marketing</span>
+              <span class="demo-crumb-sep">/</span>
+              <span class="demo-crumb-current">Customer feedback</span>
+            </div>
+            <div class="demo-topbar-actions">
+              <span class="demo-draft-tag">Draft</span>
+              <span class="demo-tool-btn">Customize</span>
+              <span class="demo-tool-btn">Preview</span>
+              <span class="demo-publish-btn">Publish</span>
+            </div>
+          </div>
+
+          <!-- Form Canvas -->
+          <div class="demo-canvas" id="demoCanvas">
+            <!-- Brand logo mark added by Ask Tally AI -->
+            <div class="demo-brand-mark" id="demoBrandMark">✳</div>
+
+            <!-- Title -->
+            <div class="demo-title-row">
+              <span id="demoTitleText"></span><span class="demo-caret" id="demoTitleCaret"></span>
+            </div>
+
+            <!-- Subtitle + Highlight Formatting Popover -->
+            <div class="demo-subtitle-row" id="demoSubtitleRow">
+              <span>Hey there! 👋</span><br>
+              <span>Tell us what you think, it takes <span id="demoHighlightSpan">less than a minute</span>.</span>
+              <div class="demo-format-bar" id="demoFormatBar">
+                <strong>B</strong><em>I</em><u>U</u><span>A</span><span>🔗</span>
+              </div>
+            </div>
+
+            <!-- Name & Email 2-column row -->
+            <div class="demo-fields-grid" id="demoFieldsGrid">
+              <div class="demo-field" id="demoNameField">
+                <label>Name <span class="demo-req">*</span></label>
+                <div class="demo-input"></div>
+              </div>
+              <div class="demo-field" id="demoEmailField">
+                <label>Email <span class="demo-req">*</span></label>
+                <div class="demo-input"></div>
+              </div>
+            </div>
+
+            <!-- Slash Menu Popup -->
+            <div class="demo-slash-menu" id="demoSlashMenu">
+              <div class="demo-slash-item is-active" id="slashItemLabel"></div>
+            </div>
+
+            <!-- Linear Scale 0-10 -->
+            <div class="demo-scale-block" id="demoScaleBlock">
+              <label>How likely are you to recommend us? <span class="demo-req">*</span></label>
+              <div class="demo-scale-row" id="demoScaleRow">
+                <span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span id="demoScale7">7</span><span>8</span><span>9</span><span>10</span>
+              </div>
+            </div>
+
+            <!-- Conditional Follow-up Textarea (added by AI + revealed on score <= 8) -->
+            <div class="demo-followup-block" id="demoFollowupBlock">
+              <label>What can we do to improve? <span class="demo-req">*</span></label>
+              <div class="demo-textarea">Tell us more...</div>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="demo-submit-wrap">
+              <button type="button" class="demo-submit-btn" id="demoSubmitBtn">Submit →</button>
+            </div>
+          </div>
+
+          <!-- Floating Ask Tally Pill -->
+          <button type="button" class="demo-ask-fab" id="demoAskFab">
+            <span>Ask Tally</span>
+            <span class="demo-sparkle">✦</span>
+          </button>
+
+          <!-- Ask Tally AI Side Drawer -->
+          <div class="demo-ai-drawer" id="demoAiDrawer">
+            <div class="demo-ai-header">
+              <span><strong>Ask Tally</strong> <span class="demo-beta">Beta</span></span>
+              <span class="demo-ai-close">×</span>
+            </div>
+            <div class="demo-ai-body">
+              <div class="demo-ai-user-msg" id="demoAiUserMsg">
+                Ask what we can improve for scores of 8 or lower, and apply the branding of acme.inc
+              </div>
+              <div class="demo-ai-steps" id="demoAiSteps">
+                <div class="demo-ai-step" id="aiStep1">✓ Updated styling</div>
+                <div class="demo-ai-step" id="aiStep2">✓ Added 2 blocks</div>
+                <div class="demo-ai-step" id="aiStep3">✓ Polishing the rough edges...</div>
+              </div>
+            </div>
+            <div class="demo-ai-input">Ask Tally...</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         SECTION 1: COMPANY LOGOS
+    ========================== -->
+    <section class="logos-section" aria-label="Trusted companies">
+      <p class="logos-heading">
+        <span class="logos-line">Powering 2,500,000+ teams at the world’s</span>
+        <span class="logos-line">best companies</span>
+      </p>
+
+      <div class="logos-wrap">
+        <div class="logos-group">
+          <div class="logo-item" role="img" aria-label="Notion">
+            <svg width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <path d="M4.2 5.4 L18.6 3.5 L23.5 7 L23.5 22.8 L8.8 24.4 L4.2 21.2 Z" fill="#ffffff" stroke="#111111" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M4.2 5.4 L8.8 8.3 L23.5 7" stroke="#111111" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M8.8 8.3 L8.8 24.4" stroke="#111111" stroke-width="1.8"/>
+              <path d="M12.4 19.8 V12.3 L18.6 19.6 V11.7" stroke="#111111" stroke-width="2.1" stroke-linecap="square" stroke-linejoin="miter"/>
+            </svg>
+            <span class="logo-notion-text">Notion</span>
+          </div>
+
+          <div class="logo-item" role="img" aria-label="make">
+            <svg width="26" height="18" viewBox="0 0 28 20" fill="#111111" aria-hidden="true">
+              <rect x="4" y="2.2" width="4.4" height="15.6" rx="0.8" transform="rotate(24 6.2 10)"/>
+              <rect x="12.2" y="2.2" width="4.4" height="15.6" rx="0.8" transform="rotate(12 14.4 10)"/>
+              <rect x="19.8" y="2.2" width="4.4" height="15.6" rx="0.8"/>
+            </svg>
+            <span class="logo-make-text">make</span>
+          </div>
+
+          <div class="logo-item" role="img" aria-label="ghost">
+            <svg width="26" height="26" viewBox="0 0 32 32" fill="none" stroke="#222222" aria-hidden="true">
+              <circle cx="16" cy="16" r="12.2" stroke-width="0.9" opacity="0.9"/>
+              <ellipse cx="15.6" cy="16.3" rx="11.8" ry="12.5" transform="rotate(-18 15.6 16.3)" stroke-width="0.85" opacity="0.75"/>
+              <ellipse cx="16.4" cy="15.7" rx="12.4" ry="11.7" transform="rotate(22 16.4 15.7)" stroke-width="0.8" opacity="0.65"/>
+              <circle cx="15.3" cy="15.4" r="12.3" stroke-width="0.7" opacity="0.55"/>
+            </svg>
+            <span class="logo-ghost-text">ghost</span>
+          </div>
+        </div>
+
+        <div class="logos-group">
+          <div class="logo-item" role="img" aria-label="Brevo">
+            <span class="logo-brevo-text">Brevo</span>
+          </div>
+
+          <div class="logo-item" role="img" aria-label="Basedash">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#111111" aria-hidden="true">
+              <rect x="2" y="2" width="3.2" height="3.2"/>
+              <rect x="8.4" y="2" width="3.2" height="3.2"/>
+              <rect x="14.8" y="2" width="3.2" height="3.2"/>
+              <rect x="5.2" y="5.2" width="3.2" height="3.2"/>
+              <rect x="11.6" y="5.2" width="3.2" height="3.2"/>
+              <rect x="2" y="8.4" width="3.2" height="3.2"/>
+              <rect x="8.4" y="8.4" width="3.2" height="3.2"/>
+              <rect x="14.8" y="8.4" width="3.2" height="3.2"/>
+              <rect x="5.2" y="11.6" width="3.2" height="3.2"/>
+              <rect x="11.6" y="11.6" width="3.2" height="3.2"/>
+              <rect x="2" y="14.8" width="3.2" height="3.2"/>
+              <rect x="8.4" y="14.8" width="3.2" height="3.2"/>
+              <rect x="14.8" y="14.8" width="3.2" height="3.2"/>
+            </svg>
+            <span class="logo-basedash-text">Basedash</span>
+          </div>
+
+          <div class="logo-item" role="img" aria-label="Pret A Manger">
+            <svg width="128" height="17" viewBox="0 0 132 18" fill="#111111" aria-hidden="true">
+              <polygon points="5,3 6.2,6.4 9.8,6.5 6.9,8.7 7.9,12.1 5,10 2.1,12.1 3.1,8.7 0.2,6.5 3.8,6.4"/>
+              <text x="66" y="13.5" text-anchor="middle"
+                    font-family="Georgia, 'Times New Roman', serif"
+                    font-size="14.5" font-weight="600" letter-spacing="0.4"
+                    textLength="102" lengthAdjust="spacingAndGlyphs">PRET A MANGER</text>
+              <polygon points="127,3 128.2,6.4 131.8,6.5 128.9,8.7 129.9,12.1 127,10 124.1,12.1 125.1,8.7 122.2,6.5 125.8,6.4"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="logos-group">
+          <div class="logo-item" role="img" aria-label="granola">
+            <svg width="21" height="21" viewBox="0 0 26 26" fill="none" stroke="#111111" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+              <path d="M19.5 6.5 A9.5 9.5 0 1 0 21.8 14.5 A6.2 6.2 0 1 0 12.2 18.8 A3.3 3.3 0 0 0 15.2 12.8 L11.8 12.8"/>
+            </svg>
+            <span class="logo-granola-text">granola</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         SECTION 2: "A form builder like no other"
+    ========================== -->
+    <section class="builder-section" id="features">
+      <div class="builder-inner">
+
+        <h2 class="section-heading">A form builder like no other</h2>
+        <p class="section-subheading">
+          Tally makes it simple for anyone to build free online forms. No need to code — just type like you would in a doc, or create forms with AI.
+        </p>
+
+        <article class="unlimited-card">
+          <div class="unlimited-copy">
+            <h3 class="unlimited-title">Unlimited forms and<br class="only-mobile"> submissions for free</h3>
+            <p class="unlimited-desc">
+              Paywalls getting in the way? Not anymore. Tally gives you unlimited forms and submissions, completely free, as long as you stay within our <a href="#fair-usage" class="text-link">fair usage guidelines.</a>
+            </p>
+          </div>
+
+          <div class="unlimited-art" aria-hidden="true">
+            <svg viewBox="0 0 1060 245" preserveAspectRatio="xMaxYMax slice" fill="none">
+              <defs>
+                <pattern id="waveHalftone" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(34)">
+                  <circle cx="1.8" cy="1.8" r="0.72" fill="#3f3f46" opacity="0.58"/>
+                </pattern>
+              </defs>
+
+              <path class="only-desktop-svg" d="M1032 36 L1012 60" stroke="#ed42d4" stroke-width="2.4" stroke-linecap="round"/>
+
+              <path d="M -10 178
+                       C 100 138, 220 112, 335 128
+                       C 440 143, 520 184, 605 166
+                       C 640 158, 668 144, 698 142
+                       C 736 140, 795 175, 862 190
+                       C 906 196, 956 171, 1018 163
+                       C 1044 160, 1060 166, 1072 172
+                       L 1072 246
+                       C 1054 236, 1022 214, 976 202
+                       C 938 193, 902 204, 862 210
+                       C 810 207, 740 190, 670 174
+                       C 610 186, 535 198, 445 184
+                       C 340 168, 240 146, 120 164
+                       C 55 174, 15 188, -10 198 Z"
+                    fill="url(#waveHalftone)"/>
+
+              <path d="M -10 178
+                       C 100 138, 220 112, 335 128
+                       C 440 143, 520 184, 605 166
+                       C 640 158, 668 144, 698 142
+                       C 736 140, 795 175, 862 190
+                       C 906 196, 956 171, 1018 163
+                       C 1044 160, 1060 166, 1072 172"
+                    stroke="#52525b" stroke-width="0.95" opacity="0.52"/>
+
+              <path d="M -10 198
+                       C 15 188, 55 174, 120 164
+                       C 240 146, 340 168, 445 184
+                       C 535 198, 610 186, 670 174
+                       C 740 190, 810 207, 862 210
+                       C 902 204, 938 193, 976 202
+                       C 1022 214, 1054 236, 1072 246"
+                    stroke="#111827" stroke-width="2.0" stroke-linecap="round"/>
+
+              <g transform="translate(54 212) rotate(-14)">
+                <path d="M0 -13 L3.5 -4.2 L12.8 -3.6 L5.6 2.5 L7.8 11.6 L0 6.8 L-7.8 11.6 L-5.6 2.5 L-12.8 -3.6 L-3.5 -4.2 Z"
+                      fill="#ffffff" stroke="#18181b" stroke-width="1.8" stroke-linejoin="round"/>
+              </g>
+
+              <g transform="translate(166 192) rotate(-8)">
+                <path d="M3 -2 C-2 -6, -8 -2, -7 4 C-6 9, 0 9, 3 4 L4 -3 M4 -3 L3 5 C3 9, 9 9, 10 2 C11 -6, 6 -12, -2 -12 C-11 -12, -16 -5, -15 4 C-14 12, -6 16, 4 14"
+                      stroke="#18181b" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+
+              <g transform="translate(268 152) rotate(12)" stroke="#e535c9" stroke-width="2.1" stroke-linecap="round">
+                <path d="M-5.5 0 L5.5 0 M0 -5.5 L0 5.5"/>
+              </g>
+
+              <path d="M402 204 C409 215, 420 217, 424 206 C427 197, 423 189, 419 186"
+                    stroke="#18181b" stroke-width="1.75" stroke-linecap="round"/>
+
+              <g transform="translate(494 152) rotate(16)">
+                <path d="M-11 -14 L10 -14 C8 -2, 10 6, 13 13 L-9 14 C-11 4, -12 -5, -11 -14 Z"
+                      fill="#ffffff" stroke="#18181b" stroke-width="1.7" stroke-linejoin="round"/>
+              </g>
+
+              <path d="M674 220 C677 228, 675 236, 673 243 M679 229 C681 233, 681 239, 678 243"
+                    stroke="#18181b" stroke-width="1.65" stroke-linecap="round"/>
+
+              <g>
+                <path d="M729 136 L741 165 L725 170 Z"
+                      fill="#ffffff" stroke="#27272a" stroke-width="1.35" stroke-linejoin="round"/>
+                <path d="M711 138 C719 139, 725 138, 729 135 C731 148, 735 160, 740 169 C731 170, 724 171, 718 171 C714 159, 712 149, 711 138 Z"
+                      fill="#ffffff" stroke="#111827" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M717 172 C724 173, 734 171, 741 169"
+                      stroke="#111827" stroke-width="2.0" stroke-linecap="round"/>
+              </g>
+
+              <g transform="translate(756 96) rotate(18)">
+                <rect x="-5.5" y="-5.5" width="11" height="11" rx="1.3"
+                      fill="#ffffff" stroke="#3f3f46" stroke-width="1.35"/>
+              </g>
+
+              <g transform="translate(772 179) rotate(-8)" stroke="#e535c9" stroke-width="2.1" stroke-linecap="round">
+                <path d="M-4.6 0 L4.6 0 M0 -4.6 L0 4.6"/>
+              </g>
+
+              <g stroke="#18181b" stroke-width="1.6" stroke-linecap="round">
+                <path d="M742 225 L750 219"/>
+                <path d="M745 230 L753 224"/>
+              </g>
+
+              <path d="M768 243 C771 232, 777 231, 779 239 C781 244, 786 244, 789 238"
+                    stroke="#18181b" stroke-width="1.6" stroke-linecap="round"/>
+
+              <g>
+                <path d="M856 129 L859 133 C855 144, 849 154, 842 162 L838 160"
+                      fill="none" stroke="#52525b" stroke-width="1.05" stroke-linejoin="round"/>
+                <path d="M838 128 C845 131, 851 131, 856 129 C852 141, 845 151, 838 160 C831 157, 825 157, 820 158 C826 149, 833 139, 838 128 Z"
+                      fill="#ffffff" stroke="#3f3f46" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M856 129 C852 141, 845 151, 838 160"
+                      stroke="#111827" stroke-width="1.75" stroke-linecap="round"/>
+              </g>
+
+              <path d="M841 244 L850 233" stroke="#e535c9" stroke-width="2.2" stroke-linecap="round"/>
+
+              <g stroke="#111827" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M962 72 C975 70, 987 77, 991 89" stroke="#3f3f46" stroke-width="1.25" opacity="0.8"/>
+                <path d="M907 129 L896 139" stroke-width="1.25"/>
+                <path d="M911 136 L902 144" stroke-width="1.25"/>
+                <path d="M948 118 C963 97, 978 86, 988 90 C995 94, 994 107, 986 121 C979 135, 970 147, 959 156" stroke-width="1.75"/>
+                <path d="M956 128 C968 112, 976 102, 982 104 C986 106, 981 118, 971 133 L958 148" stroke-width="1.45"/>
+                <path d="M936 142 L958 124" stroke-width="1.45"/>
+                <path d="M946 146 L965 131" stroke-width="1.35"/>
+                <path d="M942 153 L956 158" stroke-width="1.3"/>
+                <path d="M922 133 L889 163" stroke-width="1.65"/>
+                <path d="M934 140 L902 171" stroke-width="1.65"/>
+                <path d="M918 141 L928 148" stroke-width="1.2"/>
+                <path d="M889 163 L880 166" stroke-width="1.45"/>
+                <path d="M889 163 L879 173" stroke-width="1.45"/>
+                <path d="M893 166 L883 176" stroke-width="1.45"/>
+                <path d="M897 169 L887 179" stroke-width="1.45"/>
+                <path d="M902 171 L894 180" stroke-width="1.4"/>
+                <path d="M922 95 C911 106, 912 126, 922 133 C930 138, 940 133, 943 122 C945 114, 941 101, 932 95 Z" fill="#ffffff" stroke="none"/>
+                <path d="M923 94 C912 106, 913 126, 923 133 C931 138, 941 132, 944 120" stroke-width="1.7"/>
+                <path d="M920 106 C922 104, 925 104, 927 106" stroke-width="1.15"/>
+                <path d="M930 108 C932 107, 934 108, 935 110" stroke-width="1.15"/>
+                <circle cx="923" cy="112" r="1.2" fill="#111827" stroke="none"/>
+                <circle cx="932" cy="114" r="1.15" fill="#111827" stroke="none"/>
+                <path d="M926 113 C921 119, 922 122, 926 122" stroke-width="1.25"/>
+                <path d="M924 127 C928 129, 932 127, 934 124" stroke-width="1.25"/>
+                <path d="M915 108 C913 84, 928 69, 946 74" stroke-width="1.55"/>
+                <path d="M926 94 C926 76, 944 74, 942 89 C940 99, 932 97, 935 86 C938 74, 956 72, 954 88 C952 98, 943 95, 948 84" stroke-width="1.5"/>
+                <path d="M952 78 C960 69, 974 72, 972 86 C971 91, 966 92, 964 89" stroke-width="1.35"/>
+              </g>
+
+              <g>
+                <path d="M984 155 L997 159 L992 173 L979 169 Z" fill="#ffffff" stroke="#52525b" stroke-width="1.25" stroke-linejoin="round"/>
+                <path d="M974 162 L986 157 L992 170 L979 175 Z" fill="#ffffff" stroke="#3f3f46" stroke-width="1.45" stroke-linejoin="round"/>
+              </g>
+
+              <g transform="translate(1018 159) rotate(-6)" stroke="#e535c9" stroke-width="1.85" stroke-linecap="round">
+                <path d="M-4.3 0 L4.3 0 M0 -4.3 L0 4.3"/>
+              </g>
+
+              <g stroke="#111827" stroke-width="1.75" stroke-linecap="round">
+                <path d="M944 233 L954 223"/>
+                <path d="M949 236 L959 226"/>
+                <path d="M954 239 L964 229"/>
+              </g>
+            </svg>
+          </div>
+        </article>
+
+        <div class="bento-grid">
+          <article class="feature-card">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3H6a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3h12a3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+            </svg>
+
+            <h3 class="feature-card-title">Just start typing</h3>
+            <p class="feature-card-text">
+              Tally is an online form builder that works like a text document. Type and insert blocks, just as in Notion. Or ask <a href="#tally-ai" class="text-link">Tally AI</a>, <a href="#claude" class="text-link">Claude</a>, <a href="#chatgpt" class="text-link">ChatGPT</a> or any other AI assistant to build your form.
+            </p>
+
+            <div class="typing-demo-area" id="typingDemoArea" aria-label="Interactive typing block demonstration">
+              <div class="editor-row">
+                <span class="block-controls" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2.5 4.2h11M6 4.2V3a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v1.2M4.3 4.2l.7 8.8a1 1 0 0 0 1 .9h4a1 1 0 0 0 1-.9l.7-8.8"/>
+                  </svg>
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                    <path d="M8 3v10M3 8h10"/>
+                  </svg>
+                  <svg viewBox="0 0 16 16" fill="currentColor">
+                    <circle cx="5.5" cy="3.5" r="1.15"/><circle cx="10.5" cy="3.5" r="1.15"/>
+                    <circle cx="5.5" cy="8" r="1.15"/><circle cx="10.5" cy="8" r="1.15"/>
+                    <circle cx="5.5" cy="12.5" r="1.15"/><circle cx="10.5" cy="12.5" r="1.15"/>
+                  </svg>
+                </span>
+
+                <span class="editor-input-line" id="editorInputLine">
+                  <span id="typedText">/matr</span><span class="typing-caret" id="typingCaret"></span><span class="required-dot" id="requiredDot" aria-hidden="true">•</span>
+                </span>
+              </div>
+
+              <div class="slash-menu is-open" id="slashMenu" aria-hidden="true"></div>
+
+              <div class="editor-row stars-demo-row" id="starsDemoRow" aria-hidden="true">
+                <span class="block-controls" id="starsControls">
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2.5 4.2h11M6 4.2V3a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v1.2M4.3 4.2l.7 8.8a1 1 0 0 0 1 .9h4a1 1 0 0 0 1-.9l.7-8.8"/>
+                  </svg>
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                    <path d="M8 3v10M3 8h10"/>
+                  </svg>
+                  <svg viewBox="0 0 16 16" fill="currentColor">
+                    <circle cx="5.5" cy="3.5" r="1.15"/><circle cx="10.5" cy="3.5" r="1.15"/>
+                    <circle cx="5.5" cy="8" r="1.15"/><circle cx="10.5" cy="8" r="1.15"/>
+                    <circle cx="5.5" cy="12.5" r="1.15"/><circle cx="10.5" cy="12.5" r="1.15"/>
+                  </svg>
+                </span>
+
+                <div class="stars-track" id="starsTrack">
+                  <svg class="demo-star" viewBox="0 0 24 24"><path d="M12 2.4l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.2l-5.8 3.1 1.1-6.5L2.6 9.2l6.5-.9L12 2.4z"/></svg>
+                  <svg class="demo-star" viewBox="0 0 24 24"><path d="M12 2.4l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.2l-5.8 3.1 1.1-6.5L2.6 9.2l6.5-.9L12 2.4z"/></svg>
+                  <svg class="demo-star" viewBox="0 0 24 24"><path d="M12 2.4l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.2l-5.8 3.1 1.1-6.5L2.6 9.2l6.5-.9L12 2.4z"/></svg>
+                  <svg class="demo-star" viewBox="0 0 24 24"><path d="M12 2.4l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.2l-5.8 3.1 1.1-6.5L2.6 9.2l6.5-.9L12 2.4z"/></svg>
+                  <svg class="demo-star" viewBox="0 0 24 24"><path d="M12 2.4l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.2l-5.8 3.1 1.1-6.5L2.6 9.2l6.5-.9L12 2.4z"/></svg>
+
+                  <svg class="demo-pointer" id="demoPointer" viewBox="0 0 18 22" fill="none">
+                    <path d="M2 2 L15 10.5 L9.2 12 L12.2 18.2 L9.6 19.5 L6.7 13.3 L2.5 17 Z"
+                          fill="#ffffff" stroke="#111111" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="4" y="11" width="16" height="10" rx="2" ry="2"/>
+              <path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+            </svg>
+
+            <h3 class="feature-card-title">Privacy-friendly form builder</h3>
+            <p class="feature-card-text">
+              Your data privacy and security are our top priorities. We are <strong>GDPR compliant</strong> and treat your data with care and confidentiality.
+            </p>
+            <p class="feature-card-text">
+              Tally is <strong>hosted in Europe</strong>, we don’t use cookie-tracking, and all form data is securely stored, and<br class="only-mobile"> <span class="privacy-line"><strong>encrypted</strong> both in transit and at rest.</span> <a href="#gdpr" class="text-link gdpr-link">Learn more about Tally &amp; GDPR.</a>
+            </p>
+          </article>
+        </div>
+
+        <div class="testimonial-block">
+          <blockquote class="testimonial-quote">
+            “Loving Tally! Not sure why I only started using it now, so good!”
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">
+              <svg viewBox="0 0 40 42" width="34" height="36" fill="none">
+                <path d="M9.5 17 C8.5 8.5, 15 4, 22.5 4.5 C29.5 5, 32.5 10.5, 31 18 C30 14, 26.5 11.5, 22.5 11.5 C17.5 11.5, 13 13.5, 10.5 17.5 Z" fill="#111111"/>
+                <path d="M9.5 15.5 C9.2 18.5, 10.5 21, 12 22 L12.5 16 Z" fill="#111111"/>
+                <path d="M31 15 C31.2 18, 30 20.5, 28.5 21.5 L28.2 15.5 Z" fill="#111111"/>
+                <path d="M11.5 17 C11 26.5, 14.5 34.5, 20.5 35.5 C26.5 34.5, 30 26.5, 29.5 17" fill="#ffffff" stroke="#111111" stroke-width="1.35" stroke-linecap="round"/>
+                <path d="M11.3 20.5 C9.2 20.8, 9.2 24.5, 11.6 25.2" stroke="#111111" stroke-width="1.25" stroke-linecap="round"/>
+                <path d="M29.6 20.5 C31.7 20.8, 31.7 24.5, 29.3 25.2" stroke="#111111" stroke-width="1.25" stroke-linecap="round"/>
+                <path d="M14.5 19 L18.3 18.7" stroke="#111111" stroke-width="1.15" stroke-linecap="round"/>
+                <path d="M22.5 18.7 L26.3 19" stroke="#111111" stroke-width="1.15" stroke-linecap="round"/>
+                <circle cx="16.5" cy="21.4" r="1.0" fill="#111111"/>
+                <circle cx="24.3" cy="21.4" r="1.0" fill="#111111"/>
+                <path d="M20.5 21 L19.8 25.3 L21.4 25.6" stroke="#111111" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M17.5 28.5 C19.3 30.2, 21.8 30.2, 23.6 28.5" stroke="#111111" stroke-width="1.2" stroke-linecap="round"/>
+                <path d="M19 32.3 C20 32.7, 21.2 32.7, 22 32.3" stroke="#71717a" stroke-width="0.9" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="author-meta">
+              <span class="author-name">Ben Lang</span>
+              <span class="author-role">Building SpaceXAI, previously at Notion</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================
+         SECTION 3: "Simple but powerful"
+    ========================== -->
+    <section class="powerful-section" id="powerful">
+      <div class="powerful-inner">
+
+        <div class="powerful-header">
+          <div class="powerful-header-copy">
+            <h2 class="powerful-heading">
+              Simple but powerful
+              <svg class="heading-highlight-wave" viewBox="0 0 110 18" fill="none" aria-hidden="true">
+                <path d="M3 13 C26 9, 58 6, 106 3"
+                      stroke="#f472b6" stroke-width="3.4" stroke-linecap="round" opacity="0.62"/>
+                <path d="M10 15 C38 11, 68 8, 98 5"
+                      stroke="#e535c9" stroke-width="1.6" stroke-linecap="round" opacity="0.72"/>
+              </svg>
+            </h2>
+            <p class="powerful-subheading">
+              Advanced features packed in a simple form builder. It couldn’t be easier to create forms that convert.
+            </p>
+          </div>
+
+          <svg class="powerful-doodle" viewBox="0 0 320 135" fill="none" aria-hidden="true">
+            <defs>
+              <radialGradient id="burstGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#f0abfc" stop-opacity="0.55"/>
+                <stop offset="55%" stop-color="#f5d0fe" stop-opacity="0.22"/>
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+
+            <ellipse cx="95" cy="70" rx="68" ry="52" fill="url(#burstGlow)"/>
+
+            <g stroke-linecap="round" stroke-width="1.65">
+              <path d="M72 32 L66 19" stroke="#e879f9"/>
+              <path d="M90 26 L90 12" stroke="#93c5fd"/>
+              <path d="M108 32 L117 19" stroke="#c084fc"/>
+              <path d="M128 45 L142 36" stroke="#f472b6"/>
+              <path d="M58 46 L42 37" stroke="#c084fc"/>
+              <path d="M52 67 L34 65" stroke="#a78bfa"/>
+              <path d="M56 88 L41 96" stroke="#f472b6"/>
+              <path d="M74 102 L66 116" stroke="#93c5fd"/>
+              <path d="M96 105 L99 121" stroke="#e879f9"/>
+              <path d="M118 96 L128 109" stroke="#a78bfa"/>
+              <path d="M132 82 L147 88" stroke="#60a5fa"/>
+            </g>
+
+            <path d="M36 52 L44 50" stroke="#27272a" stroke-width="1.3" stroke-linecap="round"/>
+            <path d="M150 28 L158 30 M153 24 L152 34 M157 25 L156 34 M149 32 L158 33" stroke="#27272a" stroke-width="1.15" stroke-linecap="round"/>
+            <path d="M48 112 C52 108, 56 108, 59 112" stroke="#27272a" stroke-width="1.25" stroke-linecap="round"/>
+            <path d="M154 114 L161 108 M158 117 L164 111" stroke="#27272a" stroke-width="1.25" stroke-linecap="round"/>
+            <circle cx="94" cy="68" r="2.2" fill="#e535c9"/>
+            <path d="M89 63 L99 73 M99 63 L89 73" stroke="#e535c9" stroke-width="1.3" stroke-linecap="round"/>
+
+            <g stroke="#1f2937" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="#ffffff">
+              <path d="M144 68 L106 67 C103 67, 102 72, 106 72 L125 73 L118 76 C116 77, 117 81, 120 81 L130 79 C130 82, 134 83, 138 80 L146 77"/>
+              <path d="M126 67 C129 63, 136 63, 139 67" fill="none"/>
+            </g>
+
+            <g transform="translate(242 62)" stroke="#111827" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M-28 -18 C-34 -34, -18 -46, 4 -44 C26 -42, 42 -26, 44 -4 C46 18, 36 42, 12 46 C-6 49, -20 40, -28 24"/>
+              <path d="M-24 -28 L-28 -41 M-14 -34 L-15 -47 M-4 -36 L-1 -48 M8 -35 L14 -46 M18 -30 L26 -40"/>
+              <path d="M27 -2 C35 -3, 38 8, 32 15 C29 18, 25 18, 24 15"/>
+              <path d="M28 5 C31 6, 30 11, 27 12" stroke-width="1.15"/>
+              <path d="M-28 -18 C-34 -4, -36 10, -28 24"/>
+              <path d="M-18 -8 C-14 -12, -8 -12, -5 -8" stroke-width="1.35"/>
+              <path d="M2 -10 C7 -13, 12 -11, 14 -7" stroke-width="1.35"/>
+              <circle cx="-13" cy="0" r="1.6" fill="#111827" stroke="none"/>
+              <circle cx="5" cy="1" r="1.6" fill="#111827" stroke="none"/>
+              <path d="M-6 2 C-14 10, -15 16, -6 17" stroke-width="1.45"/>
+              <path d="M-12 25 C-6 33, 6 33, 12 24" stroke-width="1.5"/>
+              <path d="M-14 23 L-11 26 M11 22 L14 25" stroke-width="1.15"/>
+              <path d="M-2 38 C2 39, 6 38, 9 36" stroke-width="1.15" opacity="0.65"/>
+            </g>
+          </svg>
+        </div>
+
+        <article class="powerful-card">
+          <div class="powerful-card-top">
+            <svg class="powerful-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 5v14"/>
+              <path d="M4.5 5h5"/>
+              <path d="M4.5 19h5"/>
+              <path d="M9.5 8h8a2.5 2.5 0 0 1 2.5 2.5v3A2.5 2.5 0 0 1 17.5 16h-8"/>
+              <path d="M4.5 8H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h.5"/>
+            </svg>
+
+            <h3 class="powerful-card-title">Build any form in seconds</h3>
+            <p class="powerful-card-desc">
+              Easily create online forms using our wide range of free input blocks. Collect contact info, files, signatures, payments, and much more. Build everything from surveys to quizzes to lead generation forms, or describe what you need and let <a href="#tally-ai" class="text-link">Tally AI</a> build it.
+            </p>
+          </div>
+
+          <div class="showcase-stage">
+            <div class="blocks-backdrop" id="blocksBackdrop" aria-hidden="true"></div>
+
+            <div class="preview-window" aria-label="Rotating form builder block previews">
+              <div class="preview-window-bar" aria-hidden="true">
+                <span class="preview-dot"></span>
+                <span class="preview-dot"></span>
+                <span class="preview-dot"></span>
+              </div>
+
+              <div class="preview-slides-stage" id="previewSlidesStage">
+
+                <!-- SLIDE 0: Matrix -->
+                <div class="preview-slide is-active" data-duration="3100">
+                  <div class="form-slide-q">How satisfied are you with</div>
+                  <table class="matrix-table" aria-label="Matrix satisfaction preview">
+                    <thead>
+                      <tr>
+                        <th></th>
+                        <th>Very<br>unsatisfied</th>
+                        <th>Not<br>satisfied</th>
+                        <th>Neutral</th>
+                        <th>Satisfied</th>
+                        <th>Very<br>satisfied</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th>Customer<br>support</th>
+                        <td><span class="matrix-radio is-selected"></span></td>
+                        <td><span class="matrix-radio"></span></td>
+                        <td><span class="matrix-radio"></span></td>
+                        <td><span class="matrix-radio"></span></td>
+                        <td><span class="matrix-radio"></span></td>
+                      </tr>
+                      <tr>
+                        <th>Onboarding<br>process</th>
+                        <td><span class="matrix-radio"></span></td>
+                        <td><span class="matrix-radio is-selected"></span></td>
+                        <td><span class="matrix-radio"></span></td>
+                        <td><span class="matrix-radio"></span></td>
+                        <td><span class="matrix-radio"></span></td>
+                      </tr>
+                      <tr>
+                        <th>Product speed</th>
+                        <td><span class="matrix-radio"></span></td>
+                        <td><span class="matrix-radio"></span></td>
+                        <td><span class="matrix-radio"></span></td>
+                        <td><span class="matrix-radio is-selected"></span></td>
+                        <td><span class="matrix-radio"></span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <span class="form-slide-btn">Next →</span>
+                </div>
+
+                <!-- SLIDE 1: NPS Scale (0-10) -->
+                <div class="preview-slide" data-duration="2800">
+                  <div class="form-slide-q">How likely are you to recommend us to a friend?</div>
+                  <div class="nps-row">
+                    <span class="nps-box">0</span>
+                    <span class="nps-box">1</span>
+                    <span class="nps-box">2</span>
+                    <span class="nps-box">3</span>
+                    <span class="nps-box">4</span>
+                    <span class="nps-box">5</span>
+                    <span class="nps-box">6</span>
+                    <span class="nps-box">7</span>
+                    <span class="nps-box">8</span>
+                    <span class="nps-box is-selected">9</span>
+                    <span class="nps-box">10</span>
+                  </div>
+                  <span class="form-slide-btn">Submit →</span>
+                </div>
+
+                <!-- SLIDE 2: Multi-select Services Choice Cards -->
+                <div class="preview-slide" data-duration="3000">
+                  <div class="form-slide-q">Which services do you need?</div>
+                  <div class="services-grid">
+                    <div class="service-card is-selected">
+                      <div class="service-card-head"><span class="service-badge">A</span><span>Branding</span></div>
+                      <div class="service-thumb thumb-cream">
+                        <svg viewBox="0 0 36 30" width="24" height="20" fill="none">
+                          <path d="M18 4 C9.5 4, 4 9.2, 4 15.8 C4 22.5, 9.8 26, 15.5 26 C18 26, 19.2 24.4, 18.6 22.8 C18.1 21.4, 18.8 20, 20.5 20 L23.5 20 C28.5 20, 32 17, 32 12.8 C32 7.5, 25.8 4, 18 4 Z" fill="#f3c98b" stroke="#b47a38" stroke-width="1"/>
+                          <circle cx="11.5" cy="12" r="2.2" fill="#ef4444"/>
+                          <circle cx="17.5" cy="9.2" r="2.2" fill="#eab308"/>
+                          <circle cx="24" cy="11" r="2.2" fill="#3b82f6"/>
+                          <circle cx="11.5" cy="18.2" r="2" fill="#22c55e"/>
+                        </svg>
+                      </div>
+                    </div>
+
+                    <div class="service-card is-selected">
+                      <div class="service-card-head"><span class="service-badge">B</span><span>Website</span></div>
+                      <div class="service-thumb thumb-blue">
+                        <svg viewBox="0 0 36 30" width="24" height="20" fill="none">
+                          <rect x="7" y="6" width="22" height="14" rx="1.8" fill="#18181b" stroke="#52525b" stroke-width="1"/>
+                          <rect x="9" y="8" width="18" height="10" rx="0.8" fill="#60a5fa"/>
+                          <path d="M3 22 L33 22 L30 25 L6 25 Z" fill="#d4d4d8" stroke="#71717a" stroke-width="0.9"/>
+                        </svg>
+                      </div>
+                    </div>
+
+                    <div class="service-card">
+                      <div class="service-card-head"><span class="service-badge">C</span><span>Social media</span></div>
+                      <div class="service-thumb thumb-pink">
+                        <svg viewBox="0 0 30 34" width="18" height="22" fill="none">
+                          <rect x="6" y="3" width="18" height="28" rx="3" fill="#18181b"/>
+                          <rect x="8.5" y="6.5" width="13" height="20" rx="1.2" fill="#f8fafc"/>
+                          <rect x="10" y="8.5" width="2.8" height="2.8" rx="0.6" fill="#22c55e"/>
+                          <rect x="13.6" y="8.5" width="2.8" height="2.8" rx="0.6" fill="#3b82f6"/>
+                          <rect x="17.2" y="8.5" width="2.8" height="2.8" rx="0.6" fill="#ec4899"/>
+                          <rect x="10" y="12.5" width="2.8" height="2.8" rx="0.6" fill="#f59e0b"/>
+                          <rect x="13.6" y="12.5" width="2.8" height="2.8" rx="0.6" fill="#8b5cf6"/>
+                          <rect x="17.2" y="12.5" width="2.8" height="2.8" rx="0.6" fill="#ef4444"/>
+                          <rect x="10" y="16.5" width="2.8" height="2.8" rx="0.6" fill="#06b6d4"/>
+                          <rect x="13.6" y="16.5" width="2.8" height="2.8" rx="0.6" fill="#10b981"/>
+                          <rect x="17.2" y="16.5" width="2.8" height="2.8" rx="0.6" fill="#f97316"/>
+                        </svg>
+                      </div>
+                    </div>
+
+                    <div class="service-card">
+                      <div class="service-card-head"><span class="service-badge">D</span><span>Copywriting</span></div>
+                      <div class="service-thumb thumb-green">
+                        <svg viewBox="0 0 36 30" width="24" height="20" fill="none">
+                          <path d="M5 24 L17 24" stroke="#52525b" stroke-width="1.3" stroke-linecap="round"/>
+                          <path d="M18 19 L28 6" stroke="#18181b" stroke-width="2.4" stroke-linecap="round"/>
+                          <path d="M18 19 L16 23 L20 21 Z" fill="#18181b"/>
+                          <path d="M8 18 C11 14, 17 13, 21 17 C22 18, 22 21, 18 22 L11 22 C8 22, 7 20, 8 18 Z" fill="#facc15" stroke="#ca8a04" stroke-width="0.8"/>
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                  <span class="form-slide-btn">Next →</span>
+                </div>
+
+                <!-- SLIDE 3: Date Picker -->
+                <div class="preview-slide" data-duration="2900">
+                  <div class="form-slide-q">Pick a date</div>
+                  <div class="date-input-mock">Nov 18, 2033</div>
+                  <div class="date-cal-popover">
+                    <div class="date-cal-head">
+                      <span class="date-cal-arrow">‹</span>
+                      <span>Nov ▾ &nbsp; 2033 ▾</span>
+                      <span class="date-cal-arrow">›</span>
+                    </div>
+                    <div class="date-cal-grid">
+                      <span class="date-cal-dow">Mo</span><span class="date-cal-dow">Tu</span><span class="date-cal-dow">We</span><span class="date-cal-dow">Th</span><span class="date-cal-dow">Fr</span><span class="date-cal-dow">Sa</span><span class="date-cal-dow">Su</span>
+                      <span></span><span class="date-day">1</span><span class="date-day">2</span><span class="date-day">3</span><span class="date-day">4</span><span class="date-day">5</span><span class="date-day">6</span>
+                      <span class="date-day">7</span><span class="date-day">8</span><span class="date-day">9</span><span class="date-day">10</span><span class="date-day">11</span><span class="date-day">12</span><span class="date-day">13</span>
+                      <span class="date-day">14</span><span class="date-day">15</span><span class="date-day">16</span><span class="date-day">17</span><span class="date-day is-selected">18</span><span class="date-day">19</span><span class="date-day">20</span>
+                      <span class="date-day">21</span><span class="date-day">22</span><span class="date-day">23</span><span class="date-day">24</span><span class="date-day">25</span><span class="date-day">26</span><span class="date-day">27</span>
+                      <span class="date-day">28</span><span class="date-day">29</span><span class="date-day">30</span>
+                    </div>
+                  </div>
+                  <span class="form-slide-btn">Schedule a meeting →</span>
+                </div>
+
+                <!-- SLIDE 4: Contact Details -->
+                <div class="preview-slide" data-duration="2800">
+                  <div class="form-slide-q">Your contact details</div>
+                  <div class="contact-stack">
+                    <div class="mock-input"><span>Lucy Minev</span></div>
+                    <div class="mock-input"><span>acme.inc</span></div>
+                    <div class="mock-input">
+                      <span>+1 234-567-8910</span>
+                      <span style="display:inline-flex;align-items:center;gap:2px;">
+                        <svg width="10" height="7" viewBox="0 0 18 12" aria-hidden="true">
+                          <rect width="18" height="12" fill="#ffffff"/>
+                          <rect width="18" height="1.7" y="0" fill="#dc2626"/>
+                          <rect width="18" height="1.7" y="3.4" fill="#dc2626"/>
+                          <rect width="18" height="1.7" y="6.8" fill="#dc2626"/>
+                          <rect width="18" height="1.7" y="10.3" fill="#dc2626"/>
+                          <rect width="8" height="6.8" fill="#1e3a8a"/>
+                        </svg>
+                        <span style="color:#9ca3af;font-size:6px;">▾</span>
+                      </span>
+                    </div>
+                    <div class="mock-input"><span>lucy@acme.inc</span></div>
+                  </div>
+                  <span class="form-slide-btn">Submit →</span>
+                </div>
+
+                <!-- SLIDE 5: File Upload -->
+                <div class="preview-slide" data-duration="3000">
+                  <div class="form-slide-q">Upload your brand assets</div>
+                  <div class="form-slide-sub">.png, .jpg, .pdf, .mp4, .docx, .xlsx... any file format works.</div>
+                  <div class="upload-drop-box">
+                    <div class="upload-cards-grid">
+                      <div class="uploaded-file-card">
+                        <div class="uploaded-thumb">
+                          <span class="uploaded-thumb-hello">Hello</span>
+                        </div>
+                        <div class="uploaded-meta"><span>Hello.png</span><span>🗑</span></div>
+                      </div>
+
+                      <div class="uploaded-file-card">
+                        <div class="uploaded-thumb">
+                          <svg viewBox="0 0 60 60" width="44" height="44">
+                            <circle cx="30" cy="30" r="24" fill="#ffedd5" opacity="0.7"/>
+                            <circle cx="30" cy="30" r="18" fill="#fdba74" opacity="0.8"/>
+                            <circle cx="30" cy="30" r="11" fill="#fb923c"/>
+                          </svg>
+                        </div>
+                        <div class="uploaded-meta"><span>Sun.png</span><span>🗑</span></div>
+                      </div>
+
+                      <div class="uploaded-file-card">
+                        <div class="uploaded-thumb">
+                          <svg viewBox="0 0 90 54" width="100%" height="100%" preserveAspectRatio="xMidYMax slice">
+                            <path d="M0 44 C14 40, 26 36, 36 30 C44 25, 50 22, 57 28 C64 34, 74 39, 90 42 L90 54 L0 54 Z" fill="#8fb59f"/>
+                            <path d="M0 48 C18 42, 34 38, 48 41 C60 44, 72 46, 90 44 L90 54 L0 54 Z" fill="#709b82" opacity="0.7"/>
+                          </svg>
+                        </div>
+                        <div class="uploaded-meta"><span>Mountains.png</span><span>🗑</span></div>
+                      </div>
+                    </div>
+                    <div class="upload-another-row"><span>↑</span><span>Upload another file</span></div>
+                  </div>
+                  <span class="form-slide-btn">Next →</span>
+                </div>
+
+                <!-- SLIDE 6: Signature -->
+                <div class="preview-slide" data-duration="3400" data-signature="true">
+                  <div class="form-slide-q">Please sign here</div>
+                  <div class="signature-box">
+                    <span class="sig-clear">Clear</span>
+                    <svg class="sig-svg" viewBox="0 0 280 100" fill="none">
+                      <path class="sig-path"
+                            d="M52 24 C44 40, 40 58, 46 60 C55 62, 72 34, 86 20 C76 42, 66 64, 72 68 C78 71, 88 52, 84 44 C78 34, 52 28, 48 44 C45 58, 92 78, 166 84 C205 87, 238 88, 272 86"
+                            stroke="#52525b" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="sig-hint">Sign here</span>
+                  </div>
+                  <span class="form-slide-btn is-muted" id="sigSubmitBtn">Sign →</span>
+                </div>
+
+                <!-- SLIDE 7: Payment -->
+                <div class="preview-slide" data-duration="2900">
+                  <div class="form-slide-q">Enter your payment details <span class="form-slide-req">*</span></div>
+                  <div class="payment-price">$59</div>
+                  <div class="payment-box">
+                    <div class="payment-card-row">
+                      <span class="payment-visa"><span class="visa-tag">VISA</span><span>4242</span></span>
+                      <span class="payment-exp"><span>12 / 32</span><span>123</span></span>
+                    </div>
+                    <div>Lucy Minev</div>
+                    <div>lucy@acme.inc</div>
+                  </div>
+                  <span class="form-slide-btn">Complete payment →</span>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="capabilities-grid">
+          <div class="capability-item">
+            <svg class="capability-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-3.92 7.94"/>
+            </svg>
+            <p class="capability-copy">
+              <strong>Contact info.</strong> Collect names, addresses, phone numbers, verified emails &amp; links.
+            </p>
+          </div>
+
+          <div class="capability-item">
+            <svg class="capability-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="5" width="20" height="14" rx="2"/>
+              <line x1="2" y1="10" x2="22" y2="10"/>
+            </svg>
+            <p class="capability-copy">
+              <strong>Accept payments.</strong> Sell products and tickets with Stripe, with no extra fees <span class="nowrap">on&nbsp;top.</span>
+            </p>
+          </div>
+
+          <div class="capability-item">
+            <svg class="capability-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 20h6a2 2 0 0 0 2-2V9"/>
+              <path d="M14 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h3"/>
+              <path d="M18.5 3.5a2.12 2.12 0 0 1 3 3L13 15l-4 1 1-4Z"/>
+            </svg>
+            <p class="capability-copy">
+              <strong>Signatures.</strong> Collect e-signatures and download a branded PDF.
+            </p>
+          </div>
+
+          <div class="capability-item">
+            <svg class="capability-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/>
+              <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
+              <path d="M4 22h16"/>
+              <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/>
+              <path d="M14 14.66V17c0 .55-.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/>
+              <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
+            </svg>
+            <p class="capability-copy">
+              <strong>Ratings &amp; scales.</strong> Collect opinions with ratings, rankings, linear scales, matrix, NPS and CSAT questions.
+            </p>
+          </div>
+
+          <div class="capability-item">
+            <svg class="capability-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="17 8 12 3 7 8"/>
+              <line x1="12" y1="3" x2="12" y2="15"/>
+            </svg>
+            <p class="capability-copy">
+              <strong>File uploads.</strong> Collect images, PDFs, video and audio files.
+            </p>
+          </div>
+
+          <div class="capability-item">
+            <svg class="capability-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+            <p class="capability-copy">
+              <strong>Date &amp; Time.</strong> Allow respondents to easily select date and time.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================
+         SECTION 4: "Craft intelligent forms"
+    ========================== -->
+    <section class="intelligent-section" id="intelligent">
+      <div class="intelligent-inner">
+
+        <div class="intelligent-header">
+          <div class="intelligent-header-copy">
+            <h2 class="intelligent-heading">
+              Craft intelligent forms
+              <svg class="intelligent-squiggle" viewBox="0 0 120 14" fill="none" aria-hidden="true">
+                <path d="M2 9 C14 3, 24 12, 36 6 C48 1, 58 11, 70 5 C82 0, 92 10, 104 4 C110 2, 115 5, 118 7"
+                      stroke="#e535c9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </h2>
+            <p class="intelligent-subheading">
+              Our smart features make it easy to turn your forms into a tailored experience for every respondent.
+            </p>
+          </div>
+
+          <svg class="intelligent-doodle" viewBox="0 0 290 116" fill="none" aria-hidden="true">
+            <defs>
+              <pattern id="logicHatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(42)">
+                <line x1="0" y1="0" x2="0" y2="5" stroke="#27272a" stroke-width="0.85" opacity="0.45"/>
+              </pattern>
+            </defs>
+
+            <g stroke="#18181b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="#ffffff">
+              <path d="M36 52 C32 42, 42 32, 54 34 C63 36, 67 44, 65 54"/>
+              <path d="M37 48 C34 55, 36 64, 42 68 C47 71, 55 70, 60 65"/>
+              <path d="M35 56 C31 57, 31 62, 35 63"/>
+              <path d="M40 53 L47 52 L46 58 L39 58 Z" fill="none" stroke-width="1.2"/>
+              <circle cx="43.5" cy="55.3" r="1.15" fill="#18181b" stroke="none"/>
+              <path d="M39 58 C36 61, 36 63, 40 63" fill="none" stroke-width="1.2"/>
+              <path d="M42 66 C45 68, 49 67, 51 65" fill="none" stroke-width="1.2"/>
+              <path d="M24 98 C25 82, 32 72, 44 70 L56 70 C64 72, 68 80, 69 98"/>
+              <path d="M25 98 L26 84 C27 78, 30 75, 33 74 L33 98 Z" fill="url(#logicHatch)" stroke="none"/>
+              <path d="M25 98 L26 84 C27 78, 30 75, 33 74" fill="none"/>
+              <path d="M42 70 L46 78 L50 70" fill="none"/>
+            </g>
+
+            <g stroke="#18181b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="#ffffff">
+              <path d="M76 47 C74 36, 84 29, 96 31 C106 33, 111 42, 108 54"/>
+              <path d="M77 45 C75 54, 78 63, 85 66 C92 69, 100 66, 104 59"/>
+              <path d="M76 52 C72 53, 72 58, 76 59"/>
+              <path d="M81 48 C83 47, 86 47, 88 49" fill="none" stroke-width="1.2"/>
+              <circle cx="84.5" cy="51" r="1.15" fill="#18181b" stroke="none"/>
+              <path d="M82 52 C79 56, 79 58, 83 58" fill="none" stroke-width="1.2"/>
+              <path d="M85 62 C88 64, 92 64, 95 62" fill="none" stroke-width="1.2"/>
+              <path d="M68 98 C69 80, 76 70, 89 68 L101 68 C112 70, 117 79, 118 98"/>
+              <path d="M108 75 L129 66 C132 65, 134 68, 131 70 L112 81" fill="#ffffff"/>
+              <path d="M130 66 L138 63 C140 62, 141 65, 138 66 L132 69"/>
+            </g>
+
+            <g transform="translate(154 12)" stroke="#18181b" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" fill="#ffffff">
+              <rect x="0" y="0" width="114" height="86" rx="4"/>
+              <path d="M106 0 L114 8 L114 86 L108 86" fill="none"/>
+              <path d="M0 12 L106 12" stroke-width="1.25"/>
+              <line x1="12" y1="24" x2="54" y2="24" stroke-width="1.4"/>
+              <rect x="12" y="30" width="46" height="10" rx="1.5" fill="none" stroke-width="1.2"/>
+              <line x1="12" y1="48" x2="48" y2="48" stroke-width="1.4"/>
+              <rect x="12" y="54" width="38" height="9" rx="1.5" fill="none" stroke-width="1.2"/>
+              <rect x="12" y="69" width="24" height="8" rx="1.5" fill="#18181b" stroke="none"/>
+              <rect x="64" y="20" width="34" height="32" rx="2" fill="none" stroke-width="1.2"/>
+              <path d="M64 26 L98 26" stroke-width="1.1"/>
+              <path d="M72 34 L77 39 L86 30" fill="none" stroke="#e535c9" stroke-width="1.6"/>
+              <line x1="68" y1="44" x2="94" y2="44" stroke-width="1.1"/>
+              <path d="M76 52 L76 68 L84 68" fill="none" stroke="#e535c9" stroke-width="1.4"/>
+            </g>
+
+            <line x1="6" y1="98" x2="284" y2="98" stroke="#18181b" stroke-width="1.45" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+        <!-- 1. Conditional Logic Card -->
+        <article class="logic-card">
+          <div class="logic-card-top">
+            <svg class="logic-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="6" cy="6" r="2.5"/>
+              <circle cx="6" cy="18" r="2.5"/>
+              <circle cx="18" cy="12" r="2.5"/>
+              <path d="M6 8.5v7"/>
+              <path d="M8.5 6H12a3 3 0 0 1 3 3v3"/>
+            </svg>
+
+            <h3 class="logic-card-title">Conditional logic</h3>
+            <p class="logic-card-desc">
+              Build dynamic forms that adapt to every answer. Show or hide questions and pages, jump to any page, and combine conditions with AND/OR. Or just describe the logic, and Tally AI sets it up.
+            </p>
+          </div>
+
+          <div class="logic-window-wrap">
+            <div class="logic-window" aria-label="Conditional logic preview">
+              <div class="logic-window-bar" aria-hidden="true">
+                <span class="preview-dot"></span>
+                <span class="preview-dot"></span>
+                <span class="preview-dot"></span>
+              </div>
+
+              <div class="logic-window-body">
+                <div class="logic-question">How would you rate our customer service?</div>
+
+                <div class="logic-scale-wrap">
+                  <div class="logic-scale-row">
+                    <span class="logic-scale-box">0</span>
+                    <span class="logic-scale-box">1</span>
+                    <span class="logic-scale-box">2</span>
+                    <span class="logic-scale-box">3</span>
+                    <span class="logic-scale-box">4</span>
+                    <span class="logic-scale-box">5</span>
+                    <span class="logic-scale-box">6</span>
+                    <span class="logic-scale-box">7</span>
+                    <span class="logic-scale-box">8</span>
+                    <span class="logic-scale-box is-selected">9</span>
+                    <span class="logic-scale-box">10</span>
+                  </div>
+                  <div class="logic-scale-labels">
+                    <span>Really bad</span>
+                    <span>Perfect</span>
+                  </div>
+                </div>
+
+                <div class="logic-rule-block">
+                  <div class="logic-rule-label">When</div>
+
+                  <div class="logic-pill-row">
+                    <span class="logic-pill">
+                      <span>≡</span>
+                      <span>Rating</span>
+                      <span class="logic-pill-caret">▾</span>
+                    </span>
+                    <span class="logic-pill logic-pill--op">
+                      <span>≥</span>
+                      <span class="logic-pill-caret">▾</span>
+                    </span>
+                    <span class="logic-pill logic-pill--val">
+                      <span>9</span>
+                      <span class="logic-pill-caret">▾</span>
+                    </span>
+                    <span class="logic-dots-more">⋮</span>
+                  </div>
+
+                  <div class="logic-rule-label">Then</div>
+
+                  <div class="logic-pill-row">
+                    <span class="logic-pill logic-pill--action">
+                      <span>🔀</span>
+                      <span>Jump to</span>
+                      <span class="logic-pill-caret">▾</span>
+                    </span>
+                    <span class="logic-pill">
+                      <span>📄</span>
+                      <span>Promoter #3</span>
+                      <span class="logic-pill-caret">▾</span>
+                    </span>
+                    <span class="logic-dots-more">⋮</span>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Two-Column Cards: Calculations & Hidden fields -->
+        <div class="smart-two-col">
+
+          <article class="smart-subcard">
+            <div class="smart-subcard-top">
+              <div class="smart-subcard-icon" aria-hidden="true">
+                <span class="sigma-glyph">Σ</span>
+              </div>
+              <h3 class="smart-subcard-title">Calculations</h3>
+              <p class="smart-subcard-desc">
+                Use variables to create dynamic content and calculate values, scores, and prices with formulas. Or ask Tally AI to do it for you.
+              </p>
+            </div>
+
+            <div class="subwindow-wrap">
+              <div class="subwindow" aria-label="Calculations formula preview">
+                <div class="subwindow-bar" aria-hidden="true">
+                  <span class="preview-dot"></span>
+                  <span class="preview-dot"></span>
+                  <span class="preview-dot"></span>
+                </div>
+
+                <div class="calc-window-body">
+                  <div class="calc-formula-block">
+                    <div class="logic-rule-label">Then</div>
+                    <div class="logic-pill-row">
+                      <span class="logic-pill logic-pill--action">
+                        <span>🧮</span>
+                        <span class="logic-pill-caret">▾</span>
+                      </span>
+                      <span class="logic-pill logic-pill--val">
+                        <span>Σ total</span>
+                        <span class="logic-pill-caret">▾</span>
+                      </span>
+                      <span class="logic-pill logic-pill--action">
+                        <span>ƒ</span>
+                        <span class="logic-pill-caret">▾</span>
+                      </span>
+                      <span class="logic-pill logic-pill--op">
+                        <span>=</span>
+                      </span>
+                      <span class="logic-pill">
+                        <span>Σ price</span>
+                      </span>
+                      <span class="logic-pill logic-pill--op">
+                        <span>×</span>
+                      </span>
+                      <span class="logic-pill">
+                        <span>Σ quantity</span>
+                      </span>
+                      <span class="logic-dots-more">⋮</span>
+                    </div>
+                  </div>
+                  <div class="calc-total-line">Total: $95</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="smart-subcard">
+            <div class="smart-subcard-top">
+              <div class="smart-subcard-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10.585 10.587a2 2 0 0 0 2.829 2.828"/>
+                  <path d="M16.681 16.673a8.717 8.717 0 0 1-4.681 1.327c-3.6 0-6.6-2-9-6 1.272-2.12 2.712-3.678 4.32-4.674"/>
+                  <path d="M9.878 5.087A9 9 0 0 1 12 4c3.6 0 6.6 2 9 6-.666 1.11-1.379 2.067-2.138 2.87"/>
+                  <path d="M3 3l18 18"/>
+                </svg>
+              </div>
+              <h3 class="smart-subcard-title">Hidden fields</h3>
+              <p class="smart-subcard-desc">
+                Pass data to your form with URL parameters. Pre-fill answers, track UTM parameters or personalize the form with data you already have.
+              </p>
+            </div>
+
+            <div class="subwindow-wrap">
+              <div class="subwindow" aria-label="Hidden fields URL parameter preview">
+                <div class="subwindow-bar" aria-hidden="true">
+                  <span class="preview-dot"></span>
+                  <span class="preview-dot"></span>
+                  <span class="preview-dot"></span>
+                </div>
+
+                <div class="hidden-window-body">
+                  <div class="url-pill-badge">tally.so/r/3qDpEY?name=Lucy</div>
+
+                  <div class="confirm-greeting">
+                    Hi <span class="confirm-link-blue">Lucy</span>, can you confirm your details?
+                  </div>
+
+                  <div class="confirm-fields">
+                    <div class="confirm-input-box">Email</div>
+                    <div class="confirm-input-box">Phone number</div>
+                  </div>
+
+                  <span class="confirm-btn-dark">Confirm →</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- 3. Six Smart Capabilities Grid -->
+        <div class="smart-capabilities-grid">
+
+          <div class="smart-capability-item">
+            <div class="smart-capability-icon" aria-hidden="true">
+              <span class="at-glyph">@</span>
+            </div>
+            <p class="smart-capability-copy">
+              <strong>Answer piping.</strong> Mention answers from questions to personalize your form.
+            </p>
+          </div>
+
+          <div class="smart-capability-item">
+            <div class="smart-capability-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                <path d="m15 18 2 2 4-4"/>
+              </svg>
+            </div>
+            <p class="smart-capability-copy">
+              <strong>Email notifications.</strong> Send tailored emails to yourself and respondents.
+            </p>
+          </div>
+
+          <div class="smart-capability-item">
+            <div class="smart-capability-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 14 20 9 15 4"/>
+                <path d="M4 20v-7a4 4 0 0 1 4-4h12"/>
+              </svg>
+            </div>
+            <p class="smart-capability-copy">
+              <strong>Redirect on completion.</strong> Send respondents to any web page after they submit.
+            </p>
+          </div>
+
+          <div class="smart-capability-item">
+            <div class="smart-capability-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 3 21 3 21 8"/>
+                <line x1="4" y1="20" x2="21" y2="3"/>
+                <polyline points="21 16 21 21 16 21"/>
+                <line x1="15" y1="15" x2="21" y2="21"/>
+                <line x1="4" y1="4" x2="9" y2="9"/>
+              </svg>
+            </div>
+            <p class="smart-capability-copy">
+              <strong>Randomize answers.</strong> Avoid biased data by showing answer options in a random order.
+            </p>
+          </div>
+
+          <div class="smart-capability-item">
+            <div class="smart-capability-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18" stroke-dasharray="3 2.5"/>
+              </svg>
+            </div>
+            <p class="smart-capability-copy">
+              <strong>Partial submissions.</strong> Capture unfinished form submissions.
+            </p>
+          </div>
+
+          <div class="smart-capability-item">
+            <div class="smart-capability-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                <circle cx="12" cy="16" r="1"/>
+              </svg>
+            </div>
+            <p class="smart-capability-copy">
+              <strong>reCAPTCHA.</strong> Protect your forms from spam and bots, or restrict access with a password.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- 4. Oliur Testimonial -->
+        <div class="oliur-testimonial">
+          <blockquote class="oliur-quote">
+            “Tally is my go-to platform to collect customer info and emails with custom designed forms.”
+          </blockquote>
+          <div class="oliur-author">
+            <div class="oliur-avatar" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="34" height="34" fill="none">
+                <rect width="40" height="40" rx="20" fill="#27272a"/>
+                <circle cx="20" cy="15.5" r="6.2" fill="#e4e4e7"/>
+                <path d="M8.5 34.5 C9.5 26.8, 14.5 23.5, 20 23.5 C25.5 23.5, 30.5 26.8, 31.5 34.5" fill="#e4e4e7"/>
+              </svg>
+            </div>
+            <div class="oliur-meta">
+              <span class="oliur-name">Oliur</span>
+              <span class="oliur-role">Designer, Creator, YouTuber</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================
+         SECTION 5: "Make forms uniquely yours"
+    ========================== -->
+    <section class="customize-section" id="customize">
+      <div class="customize-inner">
+
+        <div class="customize-header">
+          <div class="customize-header-copy">
+            <h2 class="customize-heading">
+              Make forms uniquely yours
+              <svg class="customize-underline" viewBox="0 0 112 14" fill="none" aria-hidden="true">
+                <path d="M2 10 C28 6, 62 4, 110 3"
+                      stroke="#f472b6" stroke-width="3.6" stroke-linecap="round" opacity="0.65"/>
+                <path d="M8 12 C34 8, 66 6, 102 5"
+                      stroke="#e535c9" stroke-width="1.5" stroke-linecap="round" opacity="0.72"/>
+              </svg>
+            </h2>
+            <p class="customize-subheading">
+              Easily customize the design and layout to fit any form to your brand.
+            </p>
+          </div>
+
+          <svg class="customize-doodle" viewBox="0 0 280 120" fill="none" aria-hidden="true">
+            <defs>
+              <radialGradient id="customPinkGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#f0abfc" stop-opacity="0.58"/>
+                <stop offset="60%" stop-color="#f5d0fe" stop-opacity="0.22"/>
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+
+            <ellipse cx="64" cy="48" rx="34" ry="26" fill="url(#customPinkGlow)"/>
+
+            <g stroke="#18181b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M98 44 C78 38, 66 56, 70 76 C73 92, 90 100, 108 96 C126 92, 134 74, 130 56 C126 42, 112 38, 98 44 Z" fill="#ffffff"/>
+              <path d="M74 62 C78 46, 98 40, 118 48 C132 54, 138 72, 130 88"/>
+              <path d="M80 58 C88 60, 96 68, 100 78"/>
+              <path d="M116 38 L120 26 M124 41 L130 29 M130 46 L138 38" stroke-width="1.35"/>
+              <circle cx="96" cy="70" r="1.45" fill="#18181b" stroke="none"/>
+              <circle cx="114" cy="68" r="1.45" fill="#18181b" stroke="none"/>
+              <path d="M104 68 C100 74, 101 79, 106 79" stroke-width="1.3"/>
+              <path d="M98 84 C104 89, 112 88, 117 82" stroke-width="1.4"/>
+              <path d="M128 65 C135 64, 138 73, 132 79" stroke-width="1.4"/>
+              <path d="M62 84 C56 80, 52 86, 58 90 C54 94, 60 98, 64 92 C68 96, 74 92, 68 88 C74 84, 68 78, 62 84 Z" fill="#f0abfc" stroke="#c026d3" stroke-width="1.1"/>
+              <circle cx="63" cy="88" r="1.7" fill="#c026d3" stroke="none"/>
+              <path d="M72 40 L76 34 M68 38 L66 31" stroke="#e535c9" stroke-width="1.4"/>
+            </g>
+
+            <g transform="translate(154 20)" stroke="#18181b" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" fill="#ffffff">
+              <rect x="0" y="0" width="96" height="78" rx="5"/>
+              <path d="M0 14 L96 14" stroke-width="1.3"/>
+              <circle cx="10" cy="7" r="1.6" fill="#d4d4d8" stroke="none"/>
+              <circle cx="17" cy="7" r="1.6" fill="#d4d4d8" stroke="none"/>
+              <circle cx="24" cy="7" r="1.6" fill="#d4d4d8" stroke="none"/>
+              <path d="M18 24 v10 M13 29 h10 M14.5 25.5 l7 7 M21.5 25.5 l-7 7" stroke-width="1.5"/>
+              <line x1="34" y1="27" x2="78" y2="27" stroke-width="1.4"/>
+              <line x1="34" y1="33" x2="64" y2="33" stroke-width="1.2" opacity="0.65"/>
+              <line x1="14" y1="45" x2="80" y2="45" stroke-width="1.25"/>
+              <line x1="14" y1="53" x2="66" y2="53" stroke-width="1.25"/>
+              <rect x="14" y="61" width="12" height="9" rx="1.5" stroke-width="1.2"/>
+              <line x1="34" y1="66" x2="62" y2="66" stroke-width="1.3"/>
+              <path d="M90 8 C96 12, 98 18, 98 28" stroke="#e535c9" stroke-width="1.35" fill="none" opacity="0.7"/>
+            </g>
+          </svg>
+        </div>
+
+        <article class="customize-card">
+          <div class="customize-card-top">
+            <svg class="customize-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="13.5" cy="6.5" r=".75" fill="currentColor"/>
+              <circle cx="17.5" cy="10.5" r=".75" fill="currentColor"/>
+              <circle cx="8.5" cy="7.5" r=".75" fill="currentColor"/>
+              <circle cx="6.5" cy="12.5" r=".75" fill="currentColor"/>
+              <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/>
+            </svg>
+
+            <h3 class="customize-card-title">Customize your form</h3>
+            <p class="customize-card-desc">
+              Start from a theme or design your own. Pick colors and fonts, add your logo and cover image, and fine-tune everything from page width, inputs and buttons down to corner radius and spacing.
+            </p>
+          </div>
+
+          <div class="customize-window-wrap">
+            <div class="customize-window" aria-label="Custom form theme previews">
+              <div class="customize-window-bar" aria-hidden="true">
+                <span class="preview-dot"></span>
+                <span class="preview-dot"></span>
+                <span class="preview-dot"></span>
+              </div>
+
+              <div class="customize-slides-stage" id="customizeSlidesStage">
+
+                <!-- THEME SLIDE 0: Sage Green Water Bottle Review -->
+                <div class="customize-slide theme-bottle is-active" data-duration="3400">
+                  <div class="theme-bottle-grid">
+                    <div class="theme-bottle-left">
+                      <h4 class="theme-bottle-title">Thank you for your<br>purchase, Filip!</h4>
+
+                      <div class="theme-bottle-label">Rate our water bottle</div>
+                      <div class="theme-bottle-stars" aria-label="4 out of 5 stars">
+                        <svg class="bottle-star is-filled" viewBox="0 0 24 24"><path d="M12 2.4l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.2l-5.8 3.1 1.1-6.5L2.6 9.2l6.5-.9L12 2.4z"/></svg>
+                        <svg class="bottle-star is-filled" viewBox="0 0 24 24"><path d="M12 2.4l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.2l-5.8 3.1 1.1-6.5L2.6 9.2l6.5-.9L12 2.4z"/></svg>
+                        <svg class="bottle-star is-filled" viewBox="0 0 24 24"><path d="M12 2.4l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.2l-5.8 3.1 1.1-6.5L2.6 9.2l6.5-.9L12 2.4z"/></svg>
+                        <svg class="bottle-star is-filled" viewBox="0 0 24 24"><path d="M12 2.4l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.2l-5.8 3.1 1.1-6.5L2.6 9.2l6.5-.9L12 2.4z"/></svg>
+                        <svg class="bottle-star" viewBox="0 0 24 24"><path d="M12 2.4l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.2l-5.8 3.1 1.1-6.5L2.6 9.2l6.5-.9L12 2.4z"/></svg>
+                      </div>
+
+                      <div class="theme-bottle-label">Leave a review</div>
+                      <div class="theme-bottle-textarea">I love the design and it keeps my water fresh and cool!</div>
+
+                      <span class="theme-bottle-btn">Submit →</span>
+                    </div>
+
+                    <div class="theme-bottle-right" aria-hidden="true">
+                      <svg class="bottle-svg" viewBox="0 0 220 260" fill="none">
+                        <defs>
+                          <linearGradient id="bottleBody" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#2c4a3a"/>
+                            <stop offset="30%" stop-color="#487059"/>
+                            <stop offset="68%" stop-color="#385a47"/>
+                            <stop offset="100%" stop-color="#1f3529"/>
+                          </linearGradient>
+                          <linearGradient id="bottleCap" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#21382c"/>
+                            <stop offset="40%" stop-color="#3c604b"/>
+                            <stop offset="100%" stop-color="#182a21"/>
+                          </linearGradient>
+                          <linearGradient id="bottleBg" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" stop-color="#f3f4f4"/>
+                            <stop offset="76%" stop-color="#eceeee"/>
+                            <stop offset="76%" stop-color="#e3e6e6"/>
+                            <stop offset="100%" stop-color="#dadede"/>
+                          </linearGradient>
+                        </defs>
+                        <rect width="220" height="260" fill="url(#bottleBg)"/>
+                        <ellipse cx="110" cy="212" rx="46" ry="8" fill="#1b2b22" opacity="0.18"/>
+                        <rect x="92" y="54" width="36" height="22" rx="5" fill="url(#bottleCap)"/>
+                        <rect x="90" y="69" width="40" height="8" rx="2" fill="#21372b"/>
+                        <path d="M93 77 H127 L128 88 C136 93, 144 102, 144 114 V200 C144 208, 136 213, 110 213 C84 213, 76 208, 76 200 V114 C76 102, 84 93, 92 88 Z" fill="url(#bottleBody)"/>
+                        <path d="M94 108 V200" stroke="#7aa38b" stroke-width="5" stroke-linecap="round" opacity="0.22"/>
+                        <path d="M93 84 H127" stroke="#182920" stroke-width="1.2" opacity="0.45"/>
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- THEME SLIDE 1: Notion Certifications & Badges -->
+                <div class="customize-slide theme-notion" data-duration="3400">
+                  <div class="theme-notion-inner">
+                    <svg class="theme-notion-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                      <path d="M12 20 L42 12 L52 19 L52 50 L22 57 L12 50 Z" fill="#ffffff" stroke="#1f2937" stroke-width="2.6" stroke-linejoin="round"/>
+                      <path d="M12 20 L22 27 L52 19" stroke="#1f2937" stroke-width="2.4" stroke-linejoin="round"/>
+                      <path d="M22 27 V57" stroke="#1f2937" stroke-width="2.4"/>
+                      <path d="M28 40 L35 47 L46 31" stroke="#1f2937" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+
+                    <h4 class="theme-notion-title">Notion Certifications &amp; Badges</h4>
+                    <p class="theme-notion-copy">
+                      We’re so excited for you to showcase your expertise with a Notion credential. Before completing the application, we recommend reviewing <span class="theme-notion-link">Notion Academy</span>. Also, you’ll submit a new application to retry a credential or pursue a new one, so keep your answers handy for easy copying and pasting.
+                    </p>
+
+                    <div class="theme-notion-label">Which credential are you pursuing? <span class="theme-notion-req">*</span></div>
+                    <div class="theme-notion-select">
+                      <span>Notion Settings &amp; Sharing Badge</span>
+                      <span aria-hidden="true">▾</span>
+                    </div>
+
+                    <span class="theme-notion-btn">Next →</span>
+                  </div>
+                </div>
+
+                <!-- THEME SLIDE 2: Dark Mode "Welcome to Tally!" -->
+                <div class="customize-slide theme-dark" data-duration="3400">
+                  <div class="theme-dark-inner">
+                    <h4 class="theme-dark-title">Welcome to Tally!</h4>
+                    <div class="theme-dark-q">Where did you discover us?</div>
+
+                    <div class="theme-dark-options">
+                      <div class="theme-dark-option"><span class="dark-opt-badge">A</span><span>Twitter</span></div>
+                      <div class="theme-dark-option is-selected"><span class="dark-opt-badge">B</span><span>LinkedIn</span></div>
+                      <div class="theme-dark-option"><span class="dark-opt-badge">C</span><span>Product Hunt</span></div>
+                      <div class="theme-dark-option"><span class="dark-opt-badge">D</span><span>Google</span></div>
+                    </div>
+
+                    <span class="theme-dark-btn">Next →</span>
+                  </div>
+                </div>
+
+                <!-- THEME SLIDE 3: Two-Column Scheduling Layout -->
+                <div class="customize-slide theme-schedule" data-duration="3400">
+                  <div class="theme-schedule-inner">
+                    <h4 class="theme-schedule-title">Let’s schedule a meeting to learn more about <span class="theme-schedule-accent">your expectations.</span></h4>
+
+                    <div class="theme-schedule-grid">
+                      <div class="sched-col">
+                        <div class="sched-label">Your details</div>
+                        <div class="sched-input"><span>Lucy Doe</span></div>
+                        <div class="sched-input"><span>lucy@acme.inc</span></div>
+                        <div class="sched-input">
+                          <span>+32 847 59 40 39</span>
+                          <span class="sched-flag-wrap" aria-hidden="true">
+                            <svg width="10" height="7" viewBox="0 0 15 10">
+                              <rect width="5" height="10" x="0" fill="#18181b"/>
+                              <rect width="5" height="10" x="5" fill="#facc15"/>
+                              <rect width="5" height="10" x="10" fill="#dc2626"/>
+                            </svg>
+                            <span class="sched-caret">▾</span>
+                          </span>
+                        </div>
+                        <div class="sched-input"><span>Co-founder</span><span class="sched-caret">▾</span></div>
+                        <div class="sched-input"><span>acme.inc</span></div>
+                        <span class="sched-btn">Book a meeting →</span>
+                      </div>
+
+                      <div class="sched-col">
+                        <div class="sched-label">Pick a date</div>
+                        <div class="sched-input"><span>Sep 15, 2023</span></div>
+                        <div class="sched-cal">
+                          <div class="sched-cal-head">September ▾ &nbsp; 2023 ▾</div>
+                          <div class="sched-cal-grid">
+                            <span class="sched-dow">Mo</span><span class="sched-dow">Tu</span><span class="sched-dow">We</span><span class="sched-dow">Th</span><span class="sched-dow">Fr</span><span class="sched-dow">Sa</span><span class="sched-dow">Su</span>
+                            <span></span><span></span><span></span><span></span><span>1</span><span>2</span><span>3</span>
+                            <span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span>
+                            <span>11</span><span>12</span><span>13</span><span>14</span><span class="sched-day-active">15</span><span>16</span><span>17</span>
+                            <span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span>
+                            <span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- THEME SLIDE 4: Executive Multiple Choice -->
+                <div class="customize-slide theme-roles" data-duration="3100">
+                  <div class="theme-roles-inner">
+                    <div class="theme-roles-q">Choose your dream title</div>
+                    <div class="theme-roles-list">
+                      <div class="theme-role-opt"><span class="role-badge">A</span><span class="role-emoji" aria-hidden="true">✍️</span><span>Executive Writer</span></div>
+                      <div class="theme-role-opt is-selected"><span class="role-badge">B</span><span class="role-emoji" aria-hidden="true">👨‍🍳</span><span>Executive Chef</span></div>
+                      <div class="theme-role-opt"><span class="role-badge">C</span><span class="role-emoji" aria-hidden="true">🥛</span><span>Executive Milkman</span></div>
+                      <div class="theme-role-opt"><span class="role-badge">D</span><span class="role-emoji" aria-hidden="true">🥣</span><span>Executive Yogurt Tester</span></div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="customize-capabilities-grid">
+
+          <div class="customize-capability-item">
+            <svg class="customize-capability-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/>
+              <path d="M19 16l.7 1.8L21.5 18.5l-1.8.7L19 21l-.7-1.8-1.8-.7 1.8-.7L19 16z"/>
+            </svg>
+            <p class="customize-capability-copy">
+              <strong>AI brand styling.</strong> Let Tally AI match your brand from your website or a screenshot.
+            </p>
+          </div>
+
+          <div class="customize-capability-item">
+            <svg class="customize-capability-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 18 22 12 16 6"/>
+              <polyline points="8 6 2 12 8 18"/>
+              <line x1="14" y1="4" x2="10" y2="20"/>
+            </svg>
+            <p class="customize-capability-copy">
+              <strong>Custom CSS.</strong> Inject custom CSS to fully control your form design.
+            </p>
+          </div>
+
+          <div class="customize-capability-item">
+            <svg class="customize-capability-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="7" height="16" rx="1"/>
+              <rect x="14" y="4" width="7" height="7" rx="1"/>
+              <rect x="14" y="14" width="7" height="6" rx="1"/>
+            </svg>
+            <p class="customize-capability-copy">
+              <strong>Column layout.</strong> Display content side-by-side using columns.
+            </p>
+          </div>
+
+          <div class="customize-capability-item">
+            <svg class="customize-capability-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 10 20 15 15 20"/>
+              <path d="M4 4v7a4 4 0 0 0 4 4h12"/>
+            </svg>
+            <p class="customize-capability-copy">
+              <strong>Multi-page forms.</strong> Create a single-page or multi-page form.
+            </p>
+          </div>
+
+          <div class="customize-capability-item">
+            <svg class="customize-capability-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <rect x="2" y="5" width="20" height="14" rx="4"/>
+              <polygon points="10,9 16,12 10,15" fill="#ffffff"/>
+            </svg>
+            <p class="customize-capability-copy">
+              <strong>Embed online content.</strong> Embed YouTube, Calendly, Maps, and more.
+            </p>
+          </div>
+
+          <div class="customize-capability-item">
+            <svg class="customize-capability-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m5 8 6 6"/>
+              <path d="m4 14 6-6 2-3"/>
+              <path d="M2 5h12"/>
+              <path d="M7 2h1"/>
+              <path d="m22 22-5-10-5 10"/>
+              <path d="M14 18h6"/>
+            </svg>
+            <p class="customize-capability-copy">
+              <strong>Multilingual forms.</strong> Let respondents fill out your form in their own language.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================
+         SECTION 6: "Share with your audience"
+    ========================== -->
+    <section class="share-section" id="share">
+      <div class="share-inner">
+
+        <div class="share-header">
+          <div class="share-header-copy">
+            <h2 class="share-heading">
+              <span class="share-word-wrap">
+                Share
+                <svg class="share-circle-mark" viewBox="0 0 112 52" fill="none" aria-hidden="true">
+                  <path d="M98 15 C84 5, 36 4, 15 16 C2 24, 5 40, 26 44 C52 49, 89 44, 102 31 C110 22, 102 10, 78 9"
+                        stroke="#e535c9" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+                </svg>
+              </span>
+              with your audience
+            </h2>
+            <p class="share-subheading">
+              Tailor how you share and display forms to connect with your audience across platforms.
+            </p>
+          </div>
+
+          <!-- Desktop Doodle: Person launching pink paper airplane -->
+          <svg class="share-doodle" viewBox="0 0 280 128" fill="none" aria-hidden="true">
+            <defs>
+              <radialGradient id="sharePlaneGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#f0abfc" stop-opacity="0.45"/>
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+
+            <ellipse cx="236" cy="24" rx="28" ry="18" fill="url(#sharePlaneGlow)"/>
+
+            <!-- Dashed flight loop -->
+            <path d="M128 84 C156 122, 238 118, 240 80 C242 54, 214 48, 200 56 C190 62, 194 42, 216 32"
+                  stroke="#52525b" stroke-width="1.2" stroke-dasharray="4 4" stroke-linecap="round" fill="none" opacity="0.72"/>
+
+            <!-- Pink paper airplane -->
+            <g transform="translate(216 20) rotate(-14)">
+              <path d="M0 10 L30 -4 L16 22 L11 13 Z" fill="#ffffff" stroke="#d946ef" stroke-width="1.7" stroke-linejoin="round"/>
+              <path d="M30 -4 L11 13 L13 20" stroke="#d946ef" stroke-width="1.4" stroke-linejoin="round" fill="none"/>
+            </g>
+
+            <!-- Hand-drawn character looking up -->
+            <g transform="translate(76 62)" stroke="#18181b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M-22 -6 C-28 -22, -10 -32, 8 -28 C24 -24, 30 -8, 24 8 C19 20, 4 26, -12 20 C-22 16, -24 6, -22 -6 Z" fill="#ffffff"/>
+              <path d="M-22 -8 C-30 -16, -20 -30, -6 -28 C2 -36, 18 -30, 18 -20 C28 -22, 32 -8, 24 -2" stroke-width="1.5"/>
+              <path d="M-12 -18 C-6 -24, 2 -22, 6 -16" stroke-width="1.3"/>
+              <circle cx="-1" cy="-6" r="1.4" fill="#18181b" stroke="none"/>
+              <circle cx="11" cy="-4" r="1.4" fill="#18181b" stroke="none"/>
+              <path d="M6 -3 C10 2, 7 6, 2 6" stroke-width="1.3"/>
+              <path d="M-7 8 C-2 14, 7 14, 12 9" stroke-width="1.4"/>
+              <path d="M-21 0 C-28 2, -26 12, -19 12" stroke-width="1.35"/>
+              <path d="M-16 20 C-24 28, -28 40, -24 52"/>
+              <path d="M22 8 C34 10, 42 4, 48 -4 C52 -10, 56 -6, 52 2 C46 14, 36 22, 26 26"/>
+              <path d="M24 24 C30 34, 32 44, 28 52"/>
+              <path d="M-4 28 C4 34, 14 34, 20 28" stroke-width="1.25" opacity="0.65"/>
+            </g>
+
+            <path d="M40 34 L46 28 M36 42 L44 42" stroke="#18181b" stroke-width="1.25" stroke-linecap="round"/>
+            <path d="M138 30 L144 26 M140 38 L147 38" stroke="#18181b" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+        <div class="share-bento">
+
+          <!-- Left Card: Embed -->
+          <article class="share-card share-card--embed">
+            <div class="share-card-top">
+              <svg class="share-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="2"/>
+                <line x1="3" y1="9.5" x2="21" y2="9.5"/>
+                <line x1="9" y1="9.5" x2="9" y2="20"/>
+              </svg>
+
+              <h3 class="share-card-title">Embed</h3>
+              <p class="share-card-desc">
+                Embed your forms in your website, landing page or <a href="#notion" class="text-link">Notion</a>. Whether you use <a href="#webflow" class="text-link">Webflow</a>, <a href="#framer" class="text-link">Framer</a>, <a href="#canva" class="text-link">Canva</a>, <a href="#wordpress" class="text-link">WordPress</a> or an AI builder like <a href="#lovable" class="text-link">Lovable</a>, it takes a copy-paste or a single prompt.
+              </p>
+            </div>
+
+            <div class="embed-stage">
+              <svg class="embed-arrow" viewBox="0 0 92 86" fill="none" aria-hidden="true">
+                <path d="M10 8 C34 26, 56 50, 74 74"
+                      stroke="#e535c9" stroke-width="3.2" stroke-linecap="round"/>
+                <path d="M58 70 L76 76 L72 57"
+                      stroke="#e535c9" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+
+              <div class="embed-preview-window">
+                <div class="embed-window-bar" aria-hidden="true">
+                  <span class="preview-dot"></span>
+                  <span class="preview-dot"></span>
+                  <span class="preview-dot"></span>
+                </div>
+
+                <div class="embed-window-body">
+                  <div class="embed-question">
+                    <span>Rate our homepage</span>
+                    <span class="embed-req-badge" aria-hidden="true">*</span>
+                  </div>
+
+                  <div class="embed-stars-row" id="embedStarsRow" role="group" aria-label="Rate our homepage">
+                    <button type="button" class="embed-star-btn" data-rating="1" aria-label="1 star">
+                      <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+                    </button>
+                    <button type="button" class="embed-star-btn" data-rating="2" aria-label="2 stars">
+                      <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+                    </button>
+                    <button type="button" class="embed-star-btn" data-rating="3" aria-label="3 stars">
+                      <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+                    </button>
+                    <button type="button" class="embed-star-btn" data-rating="4" aria-label="4 stars">
+                      <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+                    </button>
+                    <button type="button" class="embed-star-btn" data-rating="5" aria-label="5 stars">
+                      <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+                    </button>
+                  </div>
+
+                  <button type="button" class="embed-submit-btn" id="embedSubmitBtn">Submit →</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Right Column: 3 Stacked Share Cards -->
+          <div class="share-right-stack">
+
+            <!-- Popup Card -->
+            <article class="share-card share-card--compact">
+              <div class="share-card-top">
+                <svg class="share-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M11 19H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4"/>
+                  <rect x="13" y="13" width="8" height="6" rx="1.5"/>
+                </svg>
+
+                <h3 class="share-card-title">Popup</h3>
+                <p class="share-card-desc">
+                  Create an eye-catching popup form for your website in seconds.
+                </p>
+              </div>
+
+              <div class="share-card-footer">
+                <button type="button" class="popup-demo-btn" id="openPopupBtn">Click me</button>
+              </div>
+            </article>
+
+            <!-- Tally links Card -->
+            <article class="share-card share-card--compact">
+              <div class="share-card-top">
+                <svg class="share-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+                </svg>
+
+                <h3 class="share-card-title">Tally links</h3>
+                <p class="share-card-desc">
+                  Share your unique Tally form link with anyone, and customize link previews.
+                </p>
+              </div>
+
+              <div class="share-card-footer">
+                <div class="share-link-pill">
+                  <span class="share-link-text" id="tallyShareUrl">tally.so/r/VLkvxj</span>
+                  <button type="button" class="share-link-copy" id="copyTallyLinkBtn" aria-label="Copy Tally form link" title="Copy link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                      <polyline points="15 3 21 3 21 9"/>
+                      <line x1="10" y1="14" x2="21" y2="3"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Custom domains Card -->
+            <article class="share-card share-card--compact">
+              <div class="share-card-top">
+                <svg class="share-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"/>
+                  <line x1="3" y1="12" x2="21" y2="12"/>
+                  <path d="M12 3a14 14 0 0 1 4 9 14 14 0 0 1-4 9 14 14 0 0 1-4-9 14 14 0 0 1 4-9z"/>
+                </svg>
+
+                <h3 class="share-card-title">Custom domains</h3>
+                <p class="share-card-desc">
+                  Host forms on your own (sub)domain and send emails from your own domain.
+                </p>
+              </div>
+
+              <div class="share-card-footer">
+                <div class="share-link-pill share-link-pill--centered">
+                  <span class="share-link-text">forms.acme.com/feedback</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         SECTION 7: "Connect your favorite tools"
+    ========================== -->
+    <section class="integrations-section" id="integrations">
+      <div class="integrations-inner">
+
+        <div class="integrations-header">
+          <div class="integrations-header-copy">
+            <h2 class="integrations-heading">Connect your favorite tools</h2>
+            <p class="integrations-subheading">
+              Save time using popular integrations to sync your form submissions and build forms from your AI assistant.
+            </p>
+          </div>
+
+          <!-- Desktop Doodle: Character with TALLY clipboard -->
+          <svg class="integrations-doodle" viewBox="0 0 280 124" fill="none" aria-hidden="true">
+            <defs>
+              <radialGradient id="toolsPinkGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#f0abfc" stop-opacity="0.52"/>
+                <stop offset="60%" stop-color="#f5d0fe" stop-opacity="0.18"/>
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+
+            <ellipse cx="222" cy="54" rx="46" ry="38" fill="url(#toolsPinkGlow)"/>
+
+            <g stroke="#e535c9" stroke-width="1.55" stroke-linecap="round">
+              <path d="M180 20 L186 12"/>
+              <path d="M174 28 L166 25"/>
+              <path d="M254 22 L262 15"/>
+              <path d="M260 34 L268 32"/>
+            </g>
+
+            <g transform="translate(186 24) rotate(8)" stroke="#18181b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="0" y="6" width="56" height="72" rx="4" fill="#ffffff" stroke="#c026d3" stroke-width="1.6"/>
+              <rect x="16" y="0" width="24" height="11" rx="2" fill="#f5d0fe" stroke="#c026d3" stroke-width="1.4"/>
+              <text x="28" y="34" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" font-weight="800" fill="#18181b" stroke="none" letter-spacing="0.03em">TALLY</text>
+              <line x1="11" y1="45" x2="45" y2="45" stroke="#52525b" stroke-width="1.25"/>
+              <line x1="11" y1="53" x2="42" y2="53" stroke="#52525b" stroke-width="1.25"/>
+              <path d="M12 63 l3 3 l6 -6" stroke="#c026d3" stroke-width="1.5" fill="none"/>
+              <line x1="25" y1="62" x2="44" y2="62" stroke="#52525b" stroke-width="1.25"/>
+            </g>
+
+            <g transform="translate(132 76)" stroke="#18181b" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M-24 -6 C-28 -24, -8 -34, 12 -30 C28 -26, 36 -10, 30 6 C25 18, 8 24, -8 18 C-20 14, -22 4, -24 -6 Z" fill="#ffffff"/>
+              <path d="M-22 -14 C-16 -28, 6 -34, 22 -22 C32 -16, 36 -4, 32 8" stroke-width="1.45"/>
+              <path d="M-12 -18 C-4 -24, 6 -22, 12 -16" stroke-width="1.25"/>
+              <circle cx="4" cy="-6" r="1.4" fill="#18181b" stroke="none"/>
+              <circle cx="16" cy="-5" r="1.4" fill="#18181b" stroke="none"/>
+              <path d="M10 -2 C13 2, 10 6, 6 6" stroke-width="1.25"/>
+              <path d="M-2 9 C4 14, 13 13, 18 7" stroke-width="1.35"/>
+              <path d="M-23 -2 C-30 0, -28 10, -21 10" stroke-width="1.3"/>
+              <path d="M-14 19 C-22 26, -24 36, -20 44"/>
+              <path d="M26 14 C34 22, 38 32, 36 44"/>
+              <path d="M-4 28 C6 34, 16 34, 24 26" stroke-width="1.2" opacity="0.65"/>
+              <path d="M36 18 C46 14, 52 10, 56 12 C59 14, 54 22, 42 26" fill="#ffffff"/>
+            </g>
+
+            <path d="M88 58 C82 54, 78 60, 82 66" stroke="#18181b" stroke-width="1.25" stroke-linecap="round"/>
+            <path d="M96 48 L92 40" stroke="#18181b" stroke-width="1.25" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+        <div class="integrations-grid">
+
+          <!-- 1. ChatGPT -->
+          <div class="integration-item">
+            <span class="integration-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.5a4.2 4.2 0 0 1 3.7 2.2 4.2 4.2 0 0 1 3.8 2.2 4.2 4.2 0 0 1-.4 4.3 4.2 4.2 0 0 1 0 4.3 4.2 4.2 0 0 1-3.8 2.2 4.2 4.2 0 0 1-3.7 2.2 4.2 4.2 0 0 1-3.7-2.2 4.2 4.2 0 0 1-3.8-2.2 4.2 4.2 0 0 1 .4-4.3 4.2 4.2 0 0 1 0-4.3 4.2 4.2 0 0 1 3.8-2.2A4.2 4.2 0 0 1 12 2.5Z"/>
+                <path d="M12 7.2v4.8l4.1 2.4M12 12l-4.1 2.4M12 12l4.1-2.4M12 12L7.9 9.6M12 12v4.8"/>
+              </svg>
+            </span>
+            <p class="integration-copy">
+              <strong>ChatGPT.</strong> Build forms and analyze results in ChatGPT.
+            </p>
+          </div>
+
+          <!-- 2. Claude -->
+          <div class="integration-item">
+            <span class="integration-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#d97757" stroke-width="1.9" stroke-linecap="round">
+                <path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3L5.3 18.7M8.4 3.2l7.2 17.6M15.6 3.2L8.4 20.8M3.2 8.4l17.6 7.2M20.8 8.4L3.2 15.6"/>
+              </svg>
+            </span>
+            <p class="integration-copy">
+              <strong>Claude.</strong> Build forms and analyze results in Claude.
+            </p>
+          </div>
+
+          <!-- 3. MCP server -->
+          <div class="integration-item">
+            <span class="integration-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#18181b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 13l7-7a3 3 0 0 1 4.2 4.2l-5.6 5.6"/>
+                <path d="M8.5 16.5l5.6-5.6a3 3 0 0 1 4.2 4.2l-4.2 4.2a1.8 1.8 0 0 0 0 2.5"/>
+                <path d="M15.5 19.5l3-3"/>
+              </svg>
+            </span>
+            <p class="integration-copy">
+              <strong>MCP server.</strong> Connect Codex, Cursor, Grok or any other MCP client.
+            </p>
+          </div>
+
+          <!-- 4. Tally API -->
+          <div class="integration-item">
+            <span class="integration-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="3.2" stroke-linecap="butt">
+                <path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/>
+              </svg>
+            </span>
+            <p class="integration-copy">
+              <strong>Tally API.</strong> Create forms and sync submissions from your code.
+            </p>
+          </div>
+
+          <!-- 5. Google Sheets -->
+          <div class="integration-item">
+            <span class="integration-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z" fill="#0f9d58"/>
+                <path d="M14 2l5 5h-5V2Z" fill="#87ceac"/>
+                <rect x="7.5" y="11" width="9" height="7" rx="0.6" stroke="#ffffff" stroke-width="1.35"/>
+                <line x1="7.5" y1="14.5" x2="16.5" y2="14.5" stroke="#ffffff" stroke-width="1.3"/>
+                <line x1="12" y1="11" x2="12" y2="18" stroke="#ffffff" stroke-width="1.3"/>
+              </svg>
+            </span>
+            <p class="integration-copy">
+              <strong>Google Sheets.</strong> Send submissions to a sheet.
+            </p>
+          </div>
+
+          <!-- 6. Notion -->
+          <div class="integration-item">
+            <span class="integration-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" fill="none">
+                <path d="M4.2 5.4 L18.6 3.5 L23.5 7 L23.5 22.8 L8.8 24.4 L4.2 21.2 Z" fill="#ffffff" stroke="#111111" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M4.2 5.4 L8.8 8.3 L23.5 7" stroke="#111111" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M8.8 8.3 L8.8 24.4" stroke="#111111" stroke-width="1.8"/>
+                <path d="M12.4 19.8 V12.3 L18.6 19.6 V11.7" stroke="#111111" stroke-width="2.1" stroke-linecap="square" stroke-linejoin="miter"/>
+              </svg>
+            </span>
+            <p class="integration-copy">
+              <strong>Notion.</strong> Send submissions to Notion.
+            </p>
+          </div>
+
+          <!-- 7. Airtable -->
+          <div class="integration-item">
+            <span class="integration-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 3.2L21 7l-9 3.8L3 7l9-3.8Z" fill="#fcb400"/>
+                <path d="M12.8 11.7l8.2-3.5v8.2l-8.2 3.5v-8.2Z" fill="#18bfff"/>
+                <path d="M11.2 11.7L3 8.2v8.2l8.2 3.5v-8.2Z" fill="#f82b60"/>
+                <path d="M11.2 11.7l-3.6 6.2L3 16.4V8.2l8.2 3.5Z" fill="#ff6f2c" opacity="0.28"/>
+              </svg>
+            </span>
+            <p class="integration-copy">
+              <strong>Airtable.</strong> Send submissions to Airtable.
+            </p>
+          </div>
+
+          <!-- 8. Webhooks -->
+          <div class="integration-item">
+            <span class="integration-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#4a1c28" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 16.98h-5.99c-1.1 0-1.95.94-2.48 1.9A4 4 0 0 1 2 17c.01-.7.2-1.4.57-2"/>
+                <path d="m6 17 3.13-5.78c.53-.97.1-2.18-.5-3.1a4 4 0 1 1 6.89-4.06"/>
+                <path d="m12 6 3.13 5.73C15.66 12.7 16.9 13 18 13a4 4 0 0 1 0 8"/>
+              </svg>
+            </span>
+            <p class="integration-copy">
+              <strong>Webhooks.</strong> Send events for new submissions to HTTP endpoints.
+            </p>
+          </div>
+
+          <!-- 9. Slack -->
+          <div class="integration-item">
+            <span class="integration-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M6.5 14.5a2 2 0 1 1-2-2h2v2Zm1 0a2 2 0 0 1 4 0v5a2 2 0 1 1-4 0v-5Z" fill="#e01e5a"/>
+                <path d="M9.5 6.5a2 2 0 1 1 2-2v2h-2Zm0 1a2 2 0 0 1 0 4h-5a2 2 0 1 1 0-4h5Z" fill="#36c5f0"/>
+                <path d="M17.5 9.5a2 2 0 1 1 2 2h-2v-2Zm-1 0a2 2 0 0 1-4 0v-5a2 2 0 1 1 4 0v5Z" fill="#2eb67d"/>
+                <path d="M14.5 17.5a2 2 0 1 1-2 2v-2h2Zm0-1a2 2 0 0 1 0-4h5a2 2 0 1 1 0 4h-5Z" fill="#ecb22e"/>
+              </svg>
+            </span>
+            <p class="integration-copy">
+              <strong>Slack.</strong> Send Slack messages for new submissions.
+            </p>
+          </div>
+
+          <!-- 10. Discord -->
+          <div class="integration-item">
+            <span class="integration-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="#5865f2">
+                <path d="M19.27 5.33A16.8 16.8 0 0 0 15.14 4c-.18.32-.39.75-.53 1.09a15.5 15.5 0 0 0-5.22 0C9.25 4.75 9.04 4.32 8.86 4a16.7 16.7 0 0 0-4.14 1.33C2.1 9.26 1.39 13.09 1.74 16.87a17 17 0 0 0 5.08 2.57c.41-.56.78-1.15 1.09-1.78-.6-.23-1.17-.5-1.72-.82.14-.1.28-.21.41-.32a12 12 0 0 0 10.8 0c.14.11.27.22.41.32-.55.32-1.12.59-1.72.82.31.63.68 1.22 1.09 1.78a17 17 0 0 0 5.08-2.57c.42-4.38-.71-8.18-2.99-11.54ZM8.68 14.55c-.99 0-1.8-.91-1.8-2.02s.79-2.03 1.8-2.03c1.01 0 1.82.92 1.8 2.03 0 1.11-.79 2.02-1.8 2.02Zm6.64 0c-.99 0-1.8-.91-1.8-2.02s.79-2.03 1.8-2.03c1.01 0 1.82.92 1.8 2.03 0 1.11-.79 2.02-1.8 2.02Z"/>
+              </svg>
+            </span>
+            <p class="integration-copy">
+              <strong>Discord.</strong> Send Discord messages for new submissions.
+            </p>
+          </div>
+
+          <!-- 11. Zapier -->
+          <div class="integration-item">
+            <span class="integration-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <rect x="1.5" y="1.5" width="21" height="21" rx="3" fill="#ff4f00"/>
+                <text x="12" y="16.2" text-anchor="middle" font-family="Inter, sans-serif" font-size="6.2" font-weight="800" fill="#ffffff" letter-spacing="-0.03em">zapier</text>
+              </svg>
+            </span>
+            <p class="integration-copy">
+              <strong>Zapier.</strong> Send submissions to your favorite tools.
+            </p>
+          </div>
+
+          <!-- 12. Make -->
+          <div class="integration-item">
+            <span class="integration-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10.5" fill="#6d00cc"/>
+                <rect x="6.5" y="7" width="2.4" height="10" rx="0.5" fill="#ffffff" transform="rotate(24 7.7 12)"/>
+                <rect x="11" y="7" width="2.4" height="10" rx="0.5" fill="#ffffff" transform="rotate(11 12.2 12)"/>
+                <rect x="15.3" y="7" width="2.4" height="10" rx="0.5" fill="#ffffff"/>
+              </svg>
+            </span>
+            <p class="integration-copy">
+              <strong>Make.</strong> Send submissions to your favorite tools.
+            </p>
+          </div>
+
+          <!-- 13. n8n -->
+          <div class="integration-item">
+            <span class="integration-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#ea4b71" stroke-width="1.65" stroke-linecap="round">
+                <path d="M5.5 12h4.2M13.5 12h2c1.2 0 1.4-2.5 2.7-2.5M13.5 12h2c1.2 0 1.4 2.5 2.7 2.5"/>
+                <circle cx="3.8" cy="12" r="1.8" fill="#ffffff"/>
+                <circle cx="11.6" cy="12" r="1.8" fill="#ffffff"/>
+                <circle cx="20" cy="9.5" r="1.8" fill="#ffffff"/>
+                <circle cx="20" cy="14.5" r="1.8" fill="#ffffff"/>
+              </svg>
+            </span>
+            <p class="integration-copy">
+              <strong>n8n.</strong> Send submissions to your favorite tools.
+            </p>
+          </div>
+
+          <!-- 14. Google Analytics -->
+          <div class="integration-item">
+            <span class="integration-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="15.5" y="3" width="4.5" height="18" rx="2.25" fill="#f9ab00"/>
+                <rect x="9.5" y="9.5" width="4.5" height="11.5" rx="2.25" fill="#e37400"/>
+                <circle cx="5.75" cy="18.75" r="2.25" fill="#e37400"/>
+              </svg>
+            </span>
+            <p class="integration-copy">
+              <strong>Google Analytics.</strong> Analyze traffic sources, visitor behavior and time spent.
+            </p>
+          </div>
+
+          <!-- 15. Meta Pixel -->
+          <div class="integration-item">
+            <span class="integration-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 2.2L20.5 7v10L12 21.8 3.5 17V7L12 2.2Z" fill="#537299"/>
+                <path d="M9 9.5L6.5 12 9 14.5M15 9.5l2.5 2.5-2.5 2.5M13 8.8l-2 6.4" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <p class="integration-copy">
+              <strong>Meta Pixel.</strong> Measure and optimize your ad campaigns.
+            </p>
+          </div>
+
+          <!-- 16. Linear -->
+          <div class="integration-item">
+            <span class="integration-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" fill="#1e1e20"/>
+                <path d="M3.2 14.4l6.4 6.4M2.2 10.6l11.2 11.2M4.3 7.2l12.5 12.5" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <p class="integration-copy">
+              <strong>Linear.</strong> Create issues in Linear for new submissions.
+            </p>
+          </div>
+
+          <!-- 17. Attio -->
+          <div class="integration-item">
+            <span class="integration-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="#111111">
+                <path d="M9.6 4.5h3.2L6.8 19H3.5l6.1-14.5Z"/>
+                <path d="M13.8 10.5h3L11.5 19H8.3l5.5-8.5Z"/>
+                <path d="M17.2 13.8l2.8 5.2h-4.2l-1.4-2.6 2.8-2.6Z"/>
+              </svg>
+            </span>
+            <p class="integration-copy">
+              <strong>Attio.</strong> Create records in Attio for new submissions.
+            </p>
+          </div>
+
+          <!-- 18. Coda -->
+          <div class="integration-item">
+            <span class="integration-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="#f46a54">
+                <path d="M4.5 3h14a1.5 1.5 0 0 1 1.5 1.5v4.6a4.2 4.2 0 1 0 0 5.8v4.6a1.5 1.5 0 0 1-1.5 1.5h-14A1.5 1.5 0 0 1 3 19.5v-15A1.5 1.5 0 0 1 4.5 3Z"/>
+              </svg>
+            </span>
+            <p class="integration-copy">
+              <strong>Coda.</strong> Send submissions to Coda.
+            </p>
+          </div>
+
+          <!-- 19. Pipedream -->
+          <div class="integration-item">
+            <span class="integration-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <rect x="2" y="2" width="20" height="20" rx="3" fill="#2cc96b"/>
+                <text x="12" y="17" text-anchor="middle" font-family="Inter, sans-serif" font-size="14.5" font-weight="800" fill="#ffffff">p</text>
+              </svg>
+            </span>
+            <p class="integration-copy">
+              <strong>Pipedream.</strong> Send submissions to your favorite tools.
+            </p>
+          </div>
+
+          <!-- 20. And many more -->
+          <div class="integration-item">
+            <span class="integration-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#e535c9" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="18" cy="6" r="2.2"/>
+                <circle cx="6" cy="18" r="2.2"/>
+                <path d="M6 5v11M6 12c4 0 5.5-2 7-4.5s2.5-1.5 2.8-1.5"/>
+                <path d="M16.5 14.5v5M14 17h5"/>
+              </svg>
+            </span>
+            <p class="integration-copy">
+              <strong>And many more.</strong> Integrate with thousands of tools using Zapier, Make or n8n.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Steven Tey Testimonial -->
+        <div class="steven-testimonial">
+          <blockquote class="steven-quote">
+            “Can attest that Tally &gt;&gt;&gt; Typeform hands down”
+          </blockquote>
+          <div class="steven-author">
+            <div class="steven-avatar" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="34" height="34" fill="none">
+                <rect width="40" height="40" rx="20" fill="#334155"/>
+                <path d="M7.5 36 C8.5 26.8, 14 23.2, 20 23.2 C26 23.2, 31.5 26.8, 32.5 36" fill="#0f172a"/>
+                <path d="M15.5 23.2 L20 29 L24.5 23.2" fill="#e2e8f0"/>
+                <circle cx="20" cy="15.2" r="6.2" fill="#f1d3bd"/>
+                <path d="M13.5 15 C13.5 10.2, 16.5 7.8, 20.5 7.8 C24.5 7.8, 26.8 10.2, 26.6 15 C25.2 12.2, 22.8 11.2, 19.6 11.6 C16.8 11.9, 14.8 13, 13.5 15 Z" fill="#18181b"/>
+                <circle cx="17.8" cy="15.4" r="0.85" fill="#18181b"/>
+                <circle cx="22.2" cy="15.4" r="0.85" fill="#18181b"/>
+                <path d="M18.2 18.2 C19.3 19.2, 20.7 19.2, 21.8 18.2" stroke="#92400e" stroke-width="0.9" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="steven-meta">
+              <span class="steven-name">Steven Tey</span>
+              <span class="steven-role">Founder Dub.co, previously at Vercel</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================
+         SECTION 8: "Designed for you"
+    ========================== -->
+    <section class="templates-section" id="templates">
+      <div class="templates-inner">
+
+        <div class="templates-header">
+          <div class="templates-header-copy">
+            <h2 class="templates-heading">
+              Designed for you
+              <svg class="templates-underline" viewBox="0 0 180 12" fill="none" aria-hidden="true">
+                <path d="M2 8 C46 5, 118 3, 178 4"
+                      stroke="#f472b6" stroke-width="3.2" stroke-linecap="round" opacity="0.65"/>
+                <path d="M12 10 C60 7, 116 5, 168 6"
+                      stroke="#e535c9" stroke-width="1.4" stroke-linecap="round" opacity="0.72"/>
+              </svg>
+            </h2>
+            <p class="templates-subheading">
+              Start from scratch or explore templates created by our community.
+            </p>
+          </div>
+
+          <!-- Desktop Doodle: Character with templates cards -->
+          <svg class="templates-doodle" viewBox="0 0 280 120" fill="none" aria-hidden="true">
+            <g transform="translate(36 16)" stroke="#18181b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="#ffffff">
+              <rect x="0" y="0" width="96" height="64" rx="4"/>
+              <path d="M0 13 H96" stroke-width="1.2"/>
+              <circle cx="9" cy="6.5" r="1.4" fill="#d4d4d8" stroke="none"/>
+              <circle cx="15" cy="6.5" r="1.4" fill="#d4d4d8" stroke="none"/>
+              <circle cx="21" cy="6.5" r="1.4" fill="#d4d4d8" stroke="none"/>
+              <rect x="10" y="22" width="34" height="14" rx="2" stroke="#e535c9"/>
+              <line x1="52" y1="25" x2="84" y2="25" stroke-width="1.2"/>
+              <line x1="52" y1="31" x2="76" y2="31" stroke-width="1.2"/>
+              <line x1="10" y1="45" x2="84" y2="45" stroke-width="1.1" opacity="0.6"/>
+              <line x1="10" y1="53" x2="68" y2="53" stroke-width="1.1" opacity="0.6"/>
+            </g>
+
+            <g transform="translate(22 72) rotate(-18)" stroke="#e535c9" stroke-width="1.35" fill="#ffffff">
+              <rect x="0" y="0" width="22" height="16" rx="2"/>
+              <rect x="26" y="4" width="18" height="14" rx="2"/>
+              <rect x="12" y="20" width="24" height="16" rx="2"/>
+            </g>
+
+            <g transform="translate(188 64)" stroke="#18181b" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M-20 -4 C-24 -22, -6 -32, 12 -28 C28 -24, 34 -8, 28 8 C23 20, 6 24, -10 18 C-18 14, -20 4, -20 -4 Z" fill="#ffffff"/>
+              <path d="M-18 -10 C-12 -24, 8 -30, 22 -18" stroke-width="1.4"/>
+              <circle cx="0" cy="-6" r="1.4" fill="#18181b" stroke="none"/>
+              <circle cx="12" cy="-4" r="1.4" fill="#18181b" stroke="none"/>
+              <path d="M-4 8 C2 14, 11 13, 16 7" stroke-width="1.35"/>
+              <path d="M-20 18 C-28 28, -30 40, -24 50"/>
+              <path d="M24 14 C32 24, 34 36, 30 50"/>
+              <path d="M-24 10 C-36 6, -48 -2, -58 -12" stroke-width="1.5"/>
+            </g>
+          </svg>
+        </div>
+
+        <article class="templates-card">
+          <div class="templates-grid">
+
+            <!-- 1. Creators -->
+            <div class="template-category">
+              <span class="template-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#e535c9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22v-9"/>
+                  <path d="M12 13C12 8.5 8 5.5 4 6.5c0 4 3 7 8 6.5Z"/>
+                  <path d="M12 11c0-4 3.5-7 8-6.5-.5 4-3.5 7-8 6.5Z"/>
+                  <path d="M8 22h8"/>
+                </svg>
+              </span>
+              <h3 class="template-cat-title">Creators</h3>
+              <ul class="template-list">
+                <li><a href="#template-order" class="template-link">Order &amp; payment form</a></li>
+                <li><a href="#template-contact" class="template-link">Contact form</a></li>
+                <li><a href="#template-quote" class="template-link">Quote request form</a></li>
+              </ul>
+            </div>
+
+            <!-- 2. Product -->
+            <div class="template-category">
+              <span class="template-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#e535c9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 3h6"/>
+                  <path d="M10 3v6.5L5.2 18a2 2 0 0 0 1.7 3h10.2a2 2 0 0 0 1.7-3L14 9.5V3"/>
+                  <path d="M7.5 15h9"/>
+                </svg>
+              </span>
+              <h3 class="template-cat-title">Product</h3>
+              <ul class="template-list">
+                <li><a href="#template-feedback" class="template-link">Feedback form</a></li>
+                <li><a href="#template-pmf" class="template-link">Product-market fit survey</a></li>
+                <li><a href="#template-waitlist" class="template-link">Waitlist form</a></li>
+              </ul>
+            </div>
+
+            <!-- 3. Marketing -->
+            <div class="template-category">
+              <span class="template-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#e535c9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6L12 3Z"/>
+                  <path d="M18.5 15l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z"/>
+                  <path d="M6 16.5l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6.6-1.4Z"/>
+                </svg>
+              </span>
+              <h3 class="template-cat-title">Marketing</h3>
+              <ul class="template-list">
+                <li><a href="#template-lead" class="template-link">Lead generation form</a></li>
+                <li><a href="#template-event" class="template-link">Event registration form</a></li>
+                <li><a href="#template-csat" class="template-link">Customer satisfaction survey</a></li>
+              </ul>
+            </div>
+
+            <!-- 4. HR -->
+            <div class="template-category">
+              <span class="template-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#e535c9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"/>
+                  <circle cx="12" cy="10" r="2.8"/>
+                  <path d="M7.5 18a4.5 4.5 0 0 1 9 0"/>
+                </svg>
+              </span>
+              <h3 class="template-cat-title">HR</h3>
+              <ul class="template-list">
+                <li><a href="#template-engagement" class="template-link">Employee engagement survey</a></li>
+                <li><a href="#template-job" class="template-link">Job application form</a></li>
+                <li><a href="#template-pto" class="template-link">Time off request form</a></li>
+              </ul>
+            </div>
+
+            <!-- 5. Office -->
+            <div class="template-category">
+              <span class="template-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#e535c9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="5" y="3" width="14" height="18" rx="1.5"/>
+                  <path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/>
+                  <path d="M10 21v-3h4v3"/>
+                </svg>
+              </span>
+              <h3 class="template-cat-title">Office</h3>
+              <ul class="template-list">
+                <li><a href="#template-suggestion" class="template-link">Suggestion box</a></li>
+                <li><a href="#template-incident" class="template-link">Incident report form</a></li>
+                <li><a href="#template-expense" class="template-link">Expense reimbursement form</a></li>
+              </ul>
+            </div>
+
+            <!-- 6. Personal -->
+            <div class="template-category">
+              <span class="template-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#e535c9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/>
+                  <circle cx="9" cy="10" r="1" fill="#e535c9" stroke="none"/>
+                  <circle cx="15" cy="10" r="1" fill="#e535c9" stroke="none"/>
+                  <path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/>
+                </svg>
+              </span>
+              <h3 class="template-cat-title">Personal</h3>
+              <ul class="template-list">
+                <li><a href="#template-personality" class="template-link">Personality quiz</a></li>
+                <li><a href="#template-rsvp" class="template-link">RSVP form</a></li>
+                <li><a href="#template-trivia" class="template-link">Trivia quiz</a></li>
+              </ul>
+            </div>
+
+          </div>
+
+          <div class="templates-card-footer">
+            <a href="#browse-templates" class="templates-cta-btn">Browse templates</a>
+          </div>
+        </article>
+
+        <!-- John O'Nolan Testimonial -->
+        <div class="john-testimonial">
+          <blockquote class="john-quote">
+            “While most tools out there are pretty clunky, Tally is an absolute joy to use. We use them for all our form needs at Ghost.”
+          </blockquote>
+          <div class="john-author">
+            <div class="john-avatar" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="36" height="36" fill="none">
+                <rect width="40" height="40" rx="20" fill="#e5e7eb"/>
+                <circle cx="20" cy="15.5" r="6" fill="#d6a584"/>
+                <path d="M8 36 C9 26, 14 23, 20 23 C26 23, 31 26, 32 36" fill="#1f2937"/>
+                <path d="M14 14 C14.5 9.5, 17 7.5, 20.5 7.5 C24 7.5, 26 9.5, 26 14 C24 11.5, 16 11.5, 14 14 Z" fill="#4b3621"/>
+                <path d="M16 18 C17.5 20.5, 22.5 20.5, 24 18" stroke="#4b3621" stroke-width="1.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="john-meta">
+              <span class="john-name">John O’Nolan</span>
+              <span class="john-role">Founder of Ghost</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================
+         SECTION 9: "Build stunning forms for free" CTA
+    ========================== -->
+    <section class="bottom-cta-section" id="get-started">
+      <div class="bottom-cta-inner">
+
+        <!-- Center Doodle: Character raising arms over laptop with pink + button -->
+        <svg class="bottom-cta-doodle" viewBox="0 0 320 230" fill="none" aria-hidden="true">
+          <g stroke="#18181b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+            <!-- Left raised arm -->
+            <path d="M126 126 C112 96, 98 68, 92 48 C90 42, 95 38, 100 42 C106 46, 108 54, 106 58"/>
+            <path d="M108 56 C114 48, 120 52, 118 62"/>
+            <path d="M116 64 C126 88, 136 108, 142 126"/>
+
+            <!-- Person body & head -->
+            <path d="M160 116 C178 112, 202 120, 206 142 C210 162, 194 176, 174 174"/>
+            <path d="M150 112 C142 100, 144 82, 154 74 C164 66, 176 74, 178 88 C180 102, 170 116, 158 114 Z" fill="#ffffff"/>
+            <!-- Bun hair & pink tie -->
+            <path d="M154 72 C152 54, 168 46, 172 60 C174 68, 164 74, 156 72" stroke-width="1.5"/>
+            <path d="M150 70 C158 66, 168 68, 174 72" stroke="#e535c9" stroke-width="2.4"/>
+            <!-- Face -->
+            <circle cx="155" cy="90" r="1.4" fill="#18181b" stroke="none"/>
+            <circle cx="167" cy="89" r="1.4" fill="#18181b" stroke="none"/>
+            <path d="M160 91 C156 96, 157 100, 162 100" stroke-width="1.35"/>
+            <path d="M155 106 C160 111, 168 110, 171 104" stroke-width="1.4"/>
+
+            <!-- Laptop base -->
+            <path d="M126 212 L144 176 L196 176 L214 212 Z" fill="#ffffff" stroke-width="1.7"/>
+            <line x1="122" y1="212" x2="218" y2="212" stroke-width="2"/>
+            <!-- Pink plus circle on laptop -->
+            <circle cx="184" cy="194" r="15" fill="#ffffff" stroke="#e535c9" stroke-width="1.8"/>
+            <path d="M184 188 v12 M178 194 h12" stroke="#e535c9" stroke-width="1.8"/>
+
+            <!-- Surrounding floating icons -->
+            <path d="M74 178 l3 6 6.5.9-4.7 4.6 1.1 6.5-5.9-3.1-5.9 3.1 1.1-6.5-4.7-4.6 6.5-.9z" stroke="#71717a" stroke-width="1.2"/>
+            <path d="M98 186 h12 M98 191 h12 M98 196 h8" stroke="#71717a" stroke-width="1.2"/>
+            <path d="M222 192 l8-2-2 8M218 202 h14" stroke="#71717a" stroke-width="1.2"/>
+            <rect x="242" y="160" width="16" height="12" rx="1.5" stroke="#71717a" stroke-width="1.2" transform="rotate(18 250 166)"/>
+            <path d="M44 198 l10-6 2 10" stroke="#71717a" stroke-width="1.2"/>
+          </g>
+        </svg>
+
+        <h2 class="bottom-cta-title">Build stunning forms for free</h2>
+        <p class="bottom-cta-subtitle">
+          It’s as simple as one-two-three, and guess what? You don’t even need an account to try it out!
+        </p>
+
+        <a href="#create" class="bottom-cta-btn">
+          <span>Create a free form</span>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 8h10M9 4l4 4-4 4"/>
+          </svg>
+        </a>
+
+        <!-- Pierre Lombard Testimonial -->
+        <div class="pierre-testimonial">
+          <blockquote class="pierre-quote">
+            “We extensively tested more than 20 form builders, and Tally just stood out from the crowd instantly. No complexity, it’s straight to the point, clean and neat. Now we just use Tally by default.”
+          </blockquote>
+          <div class="pierre-author">
+            <div class="pierre-avatar" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="36" height="36" fill="none">
+                <rect width="40" height="40" rx="20" fill="#e5e7eb"/>
+                <circle cx="20" cy="15.5" r="6" fill="#d9b29a"/>
+                <path d="M8 36 C9 26, 14 23, 20 23 C26 23, 31 26, 32 36" fill="#374151"/>
+                <circle cx="17.8" cy="15.2" r="0.8" fill="#18181b"/>
+                <circle cx="22.2" cy="15.2" r="0.8" fill="#18181b"/>
+                <path d="M17.5 18.8 C19 20, 21 20, 22.5 18.8" stroke="#92400e" stroke-width="0.9" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="pierre-meta">
+              <span class="pierre-name">Pierre Lombard</span>
+              <span class="pierre-role">Previously VP CX, Make</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================
+         SECTION 10: "Questions & answers" (FAQ)
+    ========================== -->
+    <section class="faq-section" id="faq">
+      <div class="faq-inner">
+        <h2 class="faq-heading">Questions &amp; answers</h2>
+
+        <div class="faq-list">
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Is Tally really free?</span>
+              <svg class="faq-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 4l4 4-4 4"/>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes! You can create unlimited forms and collect unlimited submissions for free as long as you follow our fair usage guidelines. Paid plans add team collaboration, custom domains, and removing Tally branding.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Can I make surveys and quizzes with Tally?</span>
+              <svg class="faq-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 4l4 4-4 4"/>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Absolutely. Use conditional logic, calculations, ratings, scales, and multiple choice blocks to build interactive surveys, quizzes, and assessments in minutes.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Is Tally an AI form builder?</span>
+              <svg class="faq-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 4l4 4-4 4"/>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes. You can describe the form you need and let Tally AI build it for you, or connect Tally to Claude, ChatGPT, or any MCP client to create and manage forms from your favorite AI assistant.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>How does Tally compare to other form builders?</span>
+              <svg class="faq-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 4l4 4-4 4"/>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Tally combines the simplicity of typing in a doc with powerful features like conditional logic, calculations, hidden fields, and Stripe payments—without locking core features behind expensive paywalls.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Is Tally safe and GDPR compliant?</span>
+              <svg class="faq-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 4l4 4-4 4"/>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes. Tally is hosted in Europe, GDPR compliant, does not use cookie-tracking, and encrypts all form data both in transit and at rest.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Who’s behind Tally?</span>
+              <svg class="faq-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 4l4 4-4 4"/>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Tally is an independent, bootstrapped company based in Ghent, Belgium, dedicated to making form building simple, fast, and accessible for everyone.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>How can I get started?</span>
+              <svg class="faq-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 4l4 4-4 4"/>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Click “Create a free form” at the top of the page and start typing. No signup or credit card is required to try it out.</p>
+            </div>
+          </details>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <!-- Brand & Social Column -->
+      <div class="footer-brand-col">
+        <a href="#" class="footer-logo" aria-label="Tally home">
+          <span>tally</span>
+          <svg class="footer-asterisk" viewBox="0 0 18 18" aria-hidden="true">
+            <path d="M9 1.4v15.2M2.4 5.2l13.2 7.6M15.6 5.2L2.4 12.8"
+                  stroke="#000000" stroke-width="2.7" stroke-linecap="butt" />
+          </svg>
+        </a>
+
+        <p class="footer-eu">
+          Made and hosted in the EU
+          <svg class="eu-flag" width="16" height="11" viewBox="0 0 16 11" aria-label="European Union flag">
+            <rect width="16" height="11" rx="1" fill="#003399"/>
+            <g fill="#FFCC00">
+              <circle cx="8" cy="2.1" r="0.5"/>
+              <circle cx="9.7" cy="2.6" r="0.5"/>
+              <circle cx="10.9" cy="3.8" r="0.5"/>
+              <circle cx="11.4" cy="5.5" r="0.5"/>
+              <circle cx="10.9" cy="7.2" r="0.5"/>
+              <circle cx="9.7" cy="8.4" r="0.5"/>
+              <circle cx="8" cy="8.9" r="0.5"/>
+              <circle cx="6.3" cy="8.4" r="0.5"/>
+              <circle cx="5.1" cy="7.2" r="0.5"/>
+              <circle cx="4.6" cy="5.5" r="0.5"/>
+              <circle cx="5.1" cy="3.8" r="0.5"/>
+              <circle cx="6.3" cy="2.6" r="0.5"/>
+            </g>
+          </svg>
+        </p>
+
+        <p class="footer-copy">© 2026 Tally BV</p>
+
+        <div class="footer-socials" aria-label="Social links">
+          <!-- X / Twitter -->
+          <a href="#x" aria-label="X" class="footer-social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
+          <!-- Reddit -->
+          <a href="#reddit" aria-label="Reddit" class="footer-social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 22a10 10 0 1 1 0-20 10 10 0 0 1 0 20Zm5.2-10.3a1.6 1.6 0 0 0-2.7-1.1 7.6 7.6 0 0 0-2.4-1l.5-2.3 1.7.4a1.1 1.1 0 1 0 .1-.7l-2-.5a.4.4 0 0 0-.5.3l-.6 2.6a7.7 7.7 0 0 0-2.5 1 1.6 1.6 0 0 0-2.7 1.1c0 .7.4 1.2 1 1.5v.3c0 2 2.2 3.5 5 3.5s5-1.6 5-3.5v-.3c.6-.3 1-.8 1-1.5Zm-7.6.9a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8Zm4.8 2.9a3.5 3.5 0 0 1-4.8 0 .3.3 0 0 1 .4-.4 2.9 2.9 0 0 0 4 0 .3.3 0 0 1 .4.4Zm-.1-1.1a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8Z"/>
+            </svg>
+          </a>
+          <!-- LinkedIn -->
+          <a href="#linkedin" aria-label="LinkedIn" class="footer-social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+            </svg>
+          </a>
+          <!-- Instagram -->
+          <a href="#instagram" aria-label="Instagram" class="footer-social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <!-- TikTok -->
+          <a href="#tiktok" aria-label="TikTok" class="footer-social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48Z"/>
+            </svg>
+          </a>
+          <!-- Bluesky -->
+          <a href="#bluesky" aria-label="Bluesky" class="footer-social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 10.8c-1.09-2.11-4.05-6.05-6.8-8-2.64-1.86-3.65-1.54-4.31-1.24-.77.35-.91 1.54-.91 2.24 0 .7.38 5.74.63 6.58.82 2.77 3.74 3.71 6.43 3.41-3.95.59-7.45 2.02-2.85 7.13 5.05 5.23 6.92-1.12 7.81-4.34.89 3.22 2.01 9.35 7.72 4.34 4.31-4.34 1.19-6.54-2.76-7.13 2.69.3 5.61-.64 6.43-3.41.25-.84.63-5.88.63-6.58 0-.7-.14-1.89-.91-2.24-.66-.3-1.67-.62-4.31 1.24-2.75 1.95-5.71 5.89-6.8 8Z"/>
+            </svg>
+          </a>
+          <!-- Threads -->
+          <a href="#threads" aria-label="Threads" class="footer-social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 12c0-4.4-2.9-7.5-7-7.5S4.5 7.6 4.5 12s3 7.5 7.5 7.5c2.5 0 4.5-.8 5.8-2.2"/>
+              <path d="M15.8 11.7c-.2-2-1.6-3.2-3.7-3.2-1.6 0-2.8.8-3.3 2"/>
+              <path d="M15.6 12.6c-.4 2-1.7 3.2-3.6 3.2-1.4 0-2.5-.8-2.5-2s1-2 2.6-2c1.4 0 2.7.5 3.7 1.3 1.2 1 1.8 2.2 1.8 3.6"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Links Column 1 -->
+      <div class="footer-links-col">
+        <div class="footer-group">
+          <h3 class="footer-heading">Product</h3>
+          <ul class="footer-list">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#customers">Customers</a></li>
+            <li><a href="#whats-new">What's new</a></li>
+            <li><a href="#roadmap">Roadmap</a></li>
+            <li><a href="#feature-requests">Feature requests</a></li>
+            <li><a href="#templates">Templates</a></li>
+            <li><a href="#integrations">Integrations</a></li>
+            <li><a href="#ai-info">AI info</a></li>
+            <li><a href="#status">Status</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-group">
+          <h3 class="footer-heading">Use cases</h3>
+          <ul class="footer-list">
+            <li><a href="#ai-form-builder">AI form builder</a></li>
+            <li><a href="#survey-maker">Survey maker</a></li>
+            <li><a href="#quiz-maker">Quiz maker</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-group">
+          <h3 class="footer-heading">Help</h3>
+          <ul class="footer-list">
+            <li><a href="#get-started">Get started</a></li>
+            <li><a href="#how-to-guides">How-to guides</a></li>
+            <li><a href="#help-center">Help center</a></li>
+            <li><a href="#contact-support">Contact support</a></li>
+            <li><a href="#hire-expert">Hire an expert</a></li>
+            <li><a href="#report-abuse">Report abuse</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Links Column 2 -->
+      <div class="footer-links-col">
+        <div class="footer-group">
+          <h3 class="footer-heading">Company</h3>
+          <ul class="footer-list">
+            <li><a href="#about">About us</a></li>
+            <li><a href="#blog" class="footer-link-underline">Blog</a></li>
+            <li><a href="#media-kit">Media kit</a></li>
+            <li><a href="#reviews">Reviews on G2</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-group">
+          <h3 class="footer-heading">Resources</h3>
+          <ul class="footer-list">
+            <li><a href="#community">Join the community</a></li>
+            <li><a href="#referral">Referral program</a></li>
+            <li><a href="#api-docs">API docs</a></li>
+            <li><a href="#mcp-server">MCP server</a></li>
+            <li><a href="#fair-usage">Fair use policy</a></li>
+            <li><a href="#gdpr">GDPR</a></li>
+            <li><a href="#terms">Terms &amp; Privacy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-group">
+          <h3 class="footer-heading">Compare</h3>
+          <ul class="footer-list">
+            <li><a href="#typeform-alternative">Typeform alternative</a></li>
+            <li><a href="#jotform-alternative">Jotform alternative</a></li>
+            <li><a href="#google-forms-alternative">Google Forms alternative</a></li>
+            <li><a href="#best-free-form-builders">Best free online form builders</a></li>
+            <li><a href="#all-comparisons">All comparisons</a></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Interactive Popup Demo Modal (triggered by "Click me" in Section 6) -->
+  <div class="popup-modal-backdrop" id="popupModal" role="dialog" aria-modal="true" aria-labelledby="popupModalTitle" hidden>
+    <div class="popup-modal-card">
+      <button type="button" class="popup-modal-close" id="closePopupBtn" aria-label="Close popup">×</button>
+      <h4 class="popup-modal-title" id="popupModalTitle">Rate our homepage <span class="embed-req-badge" aria-hidden="true">*</span></h4>
+      <p class="popup-modal-sub">This is how a Tally popup form looks on your website.</p>
+      <div class="embed-stars-row" id="popupStarsRow" role="group" aria-label="Rate our homepage">
+        <button type="button" class="embed-star-btn" data-rating="1" aria-label="1 star">
+          <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+        </button>
+        <button type="button" class="embed-star-btn" data-rating="2" aria-label="2 stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+        </button>
+        <button type="button" class="embed-star-btn" data-rating="3" aria-label="3 stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+        </button>
+        <button type="button" class="embed-star-btn" data-rating="4" aria-label="4 stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+        </button>
+        <button type="button" class="embed-star-btn" data-rating="5" aria-label="5 stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+        </button>
+      </div>
+      <button type="button" class="embed-submit-btn" id="popupSubmitBtn">Submit →</button>
+    </div>
+  </div>
+
+  <button type="button" class="help-fab" aria-label="Help">?</button>
+
+  <script src="js/index.js"></script>
+</body>
+</html>
